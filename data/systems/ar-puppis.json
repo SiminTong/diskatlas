@@ -91,8 +91,32 @@
    },
    "file": "images/ar-puppis/ar-puppis_zimpol-i-pi.png",
    "epoch": "2018-04-08"
+  },
+  {
+   "image_id": "ar-puppis_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/ar-puppis/ar-puppis_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId5544432522903057152.png",
+   "note": "Gaia DR4 source_id 5544432522903057152 (match 0.20\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "RV Tauri post-AGB circumbinary disk resolved with VLT/SPHERE ZIMPOL (V,I) and IRDIS (H); Kluska et al. 2019 (arXiv:1901.04109). Distance poorly constrained (~1-6 kpc per van Leeuwen 2007 / Gaia DR2, hence dist_pc left null); comparable systems (IRAS 08544-4431, L2 Pup) suggest ~350-500 pc may be more likely but is not adopted here without a firmer measurement.",
- "last_updated": "2026-07-08"
+ "last_updated": "2026-12-11"
 }

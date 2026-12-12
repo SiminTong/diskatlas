@@ -147,10 +147,34 @@
    "file": "images/do-tau/do-tau_13co21-mom0.png",
    "epoch": "2016-12-01",
    "content": "line"
+  },
+  {
+   "image_id": "do-tau_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/do-tau/do-tau_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId148449913884294528.png",
+   "note": "Gaia DR4 source_id 148449913884294528 (match 0.47\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": null,
- "last_updated": "2026-07-14",
+ "last_updated": "2026-12-11",
  "plx_mas": 7.2193,
  "mags": {
   "U": 12.78,

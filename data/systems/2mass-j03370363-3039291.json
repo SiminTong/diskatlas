@@ -69,8 +69,32 @@
    },
    "epoch": "2021-02-02",
    "content": "continuum"
+  },
+  {
+   "image_id": "2mass-j03370363-3039291_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/2mass-j03370363-3039291/2mass-j03370363-3039291_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId120423461276362496.png",
+   "note": "Gaia DR4 source_id 120423461276362496 (match 0.34\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "Perseus (~300 pc) transition disk with a large, spatially resolved cavity imaged in Keck/NIRC2 scattered light (Uyama+2022).",
- "last_updated": "2026-07-11"
+ "last_updated": "2026-12-11"
 }

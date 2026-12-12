@@ -1314,10 +1314,34 @@
    },
    "epoch": "2016-06-01",
    "note": "L' image shows the two known forming protoplanets PDS 70 b and c as bright point sources within the disk cavity (also a background star to the north)."
+  },
+  {
+   "image_id": "pds-70_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/pds-70/pds-70_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId6110141563309613056.png",
+   "note": "Gaia DR4 source_id 6110141563309613056 (match 0.82\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "The only system with two confirmed planets caught in formation inside its disk cavity (Keppler+2018; Haffert+2019).",
- "last_updated": "2026-09-14",
+ "last_updated": "2026-12-11",
  "plx_mas": 8.8975,
  "mags": {
   "B": 13.42,
