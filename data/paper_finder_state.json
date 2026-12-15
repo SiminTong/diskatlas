@@ -61092,7 +61092,7 @@
   "status": "ingested",
   "date": "2026-12-04",
   "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
-  "reason": "Jiang et al. 2026 ALMA Band 7 0.88 mm continuum, 30 mas CPD search (+1), plus the 12CO J=3-2 moment-0 and moment-1 maps from Fig. 2 (+2) - +3 records for ab-aur. 3-sigma 60 uJy upper limit at the proposed protoplanet locations. Channel maps and the flux-vs-host-mass scatter plot excluded."
+  "reason": "Jiang et al. 2026 ALMA Band 7 0.88 mm CPD search: all four Fig. 1 continuum panels (Briggs r=0.5, 1.0, 2.0 plus the annotated r=1.0 with HST/WFC3 H-alpha contours and proposed companion locations) and the Fig. 2 12CO J=3-2 moment-0 and moment-1 maps (+6 records for ab-aur). 3-sigma 60 uJy upper limit at the proposed protoplanet locations. Channel maps and the flux-vs-host-mass scatter plot excluded."
  },
  "2611.34613": {
   "status": "ingested",

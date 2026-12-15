@@ -1146,6 +1146,72 @@
    "wavelength_label": "12CO J=3-2 intensity-weighted velocity (moment-1 map; v_LSR 2-9 km/s)",
    "credit": "Jiang et al. 2026, Fig. 2 right (crop)",
    "note": "ALMA 12CO J=3-2 moment-1 velocity map (v_LSR colour scale 2-9 km/s) of the AB Aur disk at ~30 mas resolution, same dataset as the 0.88 mm continuum record. Shows the Keplerian-like rotation pattern with the proposed companion locations overlaid. Distinct from the existing 2017 12CO record."
+  },
+  {
+   "image_id": "ab-aur_alma088-r05-jiang26",
+   "file": "images/ab-aur/ab-aur_alma088-r05-jiang26.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 7",
+   "wavelength_um": 880,
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "wavelength_label": "0.88 mm continuum (Briggs robust r=0.5; 30 mas; asymmetric dust ring)",
+   "credit": "Jiang et al. 2026, Fig. 1 (r=0.5 panel, crop)",
+   "note": "ALMA Band 7 0.88 mm continuum image of the AB Aur disk, Briggs robust r=0.5 weighting (same 2022.1.01360.S dataset as the other Fig. 1 panels). The asymmetric ring peaks at ~0.9\" (~140 au) with unresolved central emission; the r=1.0 annotated version with the proposed companion locations and HST/WFC3 H-alpha contours is recorded separately (ab-aur_alma088-jiang26)."
+  },
+  {
+   "image_id": "ab-aur_alma088-r10-jiang26",
+   "file": "images/ab-aur/ab-aur_alma088-r10-jiang26.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 7",
+   "wavelength_um": 880,
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "wavelength_label": "0.88 mm continuum (Briggs robust r=1.0; 30 mas; asymmetric dust ring)",
+   "credit": "Jiang et al. 2026, Fig. 1 (r=1.0 panel, crop)",
+   "note": "ALMA Band 7 0.88 mm continuum image of the AB Aur disk, Briggs robust r=1.0 weighting (same 2022.1.01360.S dataset as the other Fig. 1 panels). The asymmetric ring peaks at ~0.9\" (~140 au) with unresolved central emission; the r=1.0 annotated version with the proposed companion locations and HST/WFC3 H-alpha contours is recorded separately (ab-aur_alma088-jiang26)."
+  },
+  {
+   "image_id": "ab-aur_alma088-r20-jiang26",
+   "file": "images/ab-aur/ab-aur_alma088-r20-jiang26.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 7",
+   "wavelength_um": 880,
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "wavelength_label": "0.88 mm continuum (Briggs robust r=2.0; 30 mas; asymmetric dust ring)",
+   "credit": "Jiang et al. 2026, Fig. 1 (r=2.0 panel, crop)",
+   "note": "ALMA Band 7 0.88 mm continuum image of the AB Aur disk, Briggs robust r=2.0 weighting (same 2022.1.01360.S dataset as the other Fig. 1 panels). The asymmetric ring peaks at ~0.9\" (~140 au) with unresolved central emission; the r=1.0 annotated version with the proposed companion locations and HST/WFC3 H-alpha contours is recorded separately (ab-aur_alma088-jiang26)."
   }
  ],
  "notes": null,

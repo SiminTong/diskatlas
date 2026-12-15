@@ -1528,4 +1528,6 @@ was ingested on 2026-12-04 (continuum record `ab-aur_alma088-jiang26`), not miss
 12CO J=3-2 moment-0 and moment-1 maps (30 mas, 2023 dataset) had been skipped as "line already covered".
 They are a distinct, much higher-resolution dataset from the 2017 12CO record, so both were added:
 `ab-aur_alma12co32-mom0-jiang26` and `ab-aur_alma12co32-mom1-jiang26` (+2 records).
-Atlas: 988 systems / 4815 image records / 879 papers.
+The rest of Fig. 1 was then completed too: the Briggs r=0.5, 1.0 and 2.0 continuum panels
+(`ab-aur_alma088-r05/r10/r20-jiang26`, +3), so all four Fig. 1 panels plus both Fig. 2 panels are held.
+Atlas: 988 systems / 4818 image records / 879 papers.
