@@ -1558,3 +1558,11 @@ were excluded.
 **Regression sweep:** re-running the widened matcher over 53 days (2,652 submissions) surfaced 16
 previously invisible hits beyond this paper; 9 are clear exclusions, 4 are under triage.
 Atlas: 988 systems / 4820 image records / 880 papers.
+
+**Regression sweep results (widened matcher).** Beyond 2611.13257, the 53-day re-run surfaced 15 more
+hits. Ingested **2611.07034** (Bruinsma et al., ERS HIP 65426: spaceKLIP v2.2.1 re-reduction, one panel
+per filter F250M/F300M/F356W/F410M/F444W/F1140C/F1550C, +7) and **2611.14632** (Leemker et al., PDS 70:
+3.1 mm continuum + N2H⁺ and C¹⁷O moment-0 and moment-1 maps, +5). Excluded 2201.05897 (Altair Fizeau:
+only an *injected* Δm=9.4 fake companion, no real detection), 2612.04001 (radiative-transfer
+simulations) and the remaining survey/model/spectroscopy papers. Atlas: 988 systems / 4832 image
+records / 882 papers.

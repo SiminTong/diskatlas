@@ -61315,5 +61315,29 @@
   "date": "2026-12-15",
   "title": "Mid-IR water-vapour seeing: implications for ELT/METIS high-contrast imaging",
   "reason": "Atmospheric seeing study for future ELT/METIS - no observations."
+ },
+ "2611.07034": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems (HIP 65426)",
+  "reason": "Bruinsma et al. 2026: spaceKLIP v2.2.1 uniform re-reduction of the ERS HIP 65426 b data, one panel per filter (F250M, F300M, F356W, F410M, F444W, F1140C, F1550C; +7 records for hip-65426). Same ERS 1386 observations as the Carter 2023 records, kept as a distinct published reduction. Companion-fit, SED, CMD, astrometry and table figures excluded."
+ },
+ "2611.14632": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Observational constraints on CO sequestration and disk mass (PDS 70)",
+  "reason": "Leemker et al. 2026 ALMA: 3.1 mm continuum, N2H+ J=1-0 moment-0 and C17O J=3-2 moment-0 (Fig. 1), plus the N2H+ and C17O moment-1 maps (Fig. A.3) - +5 records for pds-70 (epoch 2023). Polar deprojections, channel maps, radial profiles, spectra and posterior plots excluded."
+ },
+ "2201.05897": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "High-contrast Imaging with Fizeau Interferometry: the Case of Altair",
+  "reason": "Spalding et al. 2022: the only sky-image panel is an ADI residual of Altair containing an INJECTED fake companion (delta-m = 9.4) to demonstrate S/N; no real companion is detected. Treated like the TYC 5899 injection panel - synthetic source, not a published detection/non-detection image. All other figures are contrast/sensitivity plots or method schematics."
+ },
+ "2612.04001": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Potential detection of embedded planets with circumplanetary disks ...",
+  "reason": "Hildebrandt et al. 2026: purely radiative-transfer simulations and synthetic ERIS/METIS observations/model flux and temperature maps; no real target observations or published sky-image panels."
  }
 }

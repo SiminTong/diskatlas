@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-15 digest correction: 2611.13257 (Ferrer-Chavez et al., Nature 659, 58) had been missed by the matcher; diagnosed and fixed (added the '51 Eridani' alias; extended fresh_papers.py CTX with exoplanet/protoplanet/companion vocabulary). Ingested its FLIP 51 Eri b F410M and F430M panels (+2). Re-running the 53-day window surfaced 16 further hits: 4 under triage (2611.07034, 2201.05897, 2612.04001, 2611.14632) and 9 excluded. Atlas 988 systems / 4820 records / 880 papers, 0 errors / 0 warnings.",
+ "updated": "2026-12-15 digest correction (final): the widened matcher surfaced 16 hits. Ingested 2611.13257 (FLIP 51 Eri, +2), 2611.07034 (HIP 65426 ERS re-reduction, +7), 2611.14632 (PDS 70 ALMA, +5); excluded 13 papers (incl. 2201.05897 Altair injected-companion demo and 2612.04001 simulations). Atlas 988 systems / 4832 records / 882 papers, 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",
