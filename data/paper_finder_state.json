@@ -61243,5 +61243,17 @@
   "date": "2026-12-15",
   "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
   "reason": "Stadler et al. 2026 ALMA Band 6 COM survey: Fig. 2 moment-0 and moment-8 maps of p-H2CO (three transitions) and CH3OH 4(2)-3(1) ingested (+8 records, hd-34700); spectra, rotational diagrams, channel maps and flux-mask panels excluded."
+ },
+ "2612.07962": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+  "reason": "Courtoux et al. 2026 JWST/MIRI F1140C coronagraphy of the HD 181327 debris disk: roll 1 and roll 2 images ingested (+2, hd-181327); the inner-belt discovery. Models, azimuthal profiles, contrast curves and source tables excluded."
+ },
+ "2612.08397": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Evidence against local gravitational instability in the massive protoplanetary disk of WaOph 6",
+  "reason": "Viaux et al. 2026 ALMA Band 6 continuum of WaOph 6: the 2021 and 2025 CLEAN images ingested (+2, waoph-6; new epochs showing the spiral rotated ~4.3 deg since 2017). The 2017 panel is a duplicate of existing records; residual-after-model, PV and channel maps excluded."
  }
 }

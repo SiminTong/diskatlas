@@ -456,10 +456,56 @@
     "bibcode": "2026arXiv261135279S"
    },
    "note": "Broad-band H detection of the HD 181327 debris ring (1 arcsec ~ 48 au); geometry consistent with a radius of 84 au and inclination 30 deg, no clear asymmetry. ADI self-subtraction produces the radial spokes. A point source 4.908 arcsec west of the star is a background star (CPM)."
+  },
+  {
+   "image_id": "hd-181327_miri-f1140c-roll2",
+   "type": "disk_mm",
+   "facility": "JWST",
+   "instrument": "MIRI F1140C",
+   "wavelength_um": 11.3,
+   "wavelength_label": "F1140C (11.3 um) coronagraphy, roll 2",
+   "technique": "coronagraphy",
+   "content": "continuum",
+   "survey": null,
+   "file": "images/hd-181327/hd-181327_miri-f1140c-roll2.png",
+   "credit": "Courtoux et al. 2026, Fig. 1 (left panel, crop)",
+   "paper": {
+    "first_author": "Courtoux",
+    "year": 2026,
+    "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+    "journal": "A&A (accepted)",
+    "arxiv": "2612.07962",
+    "bibcode": "2026arXiv261207962C"
+   },
+   "epoch": "2023-09-04",
+   "note": "JWST/MIRI 4QPM F1140C coronagraphic image of the HD 181327 debris disk in roll 2 (obs 7, V3 PA 66.60 deg) after reference-star RDI subtraction; north up, east left. Reveals a new inner belt near 0.5 arcsec (~37 au) inside the known outer belt at ~1.65 arcsec (~88 au), with a faint 'third ring?' feature marked between them. Roll 2 is the higher-quality roll analysed in the paper; the two rolls were not combined."
+  },
+  {
+   "image_id": "hd-181327_miri-f1140c-roll1",
+   "type": "disk_mm",
+   "facility": "JWST",
+   "instrument": "MIRI F1140C",
+   "wavelength_um": 11.3,
+   "wavelength_label": "F1140C (11.3 um) coronagraphy, roll 1",
+   "technique": "coronagraphy",
+   "content": "continuum",
+   "survey": null,
+   "file": "images/hd-181327/hd-181327_miri-f1140c-roll1.png",
+   "credit": "Courtoux et al. 2026, Fig. A.1 (crop)",
+   "paper": {
+    "first_author": "Courtoux",
+    "year": 2026,
+    "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+    "journal": "A&A (accepted)",
+    "arxiv": "2612.07962",
+    "bibcode": "2026arXiv261207962C"
+   },
+   "epoch": "2023-09-04",
+   "note": "JWST/MIRI 4QPM F1140C coronagraphic image of the HD 181327 debris disk in roll 1 (obs 6, V3 PA 59.59 deg); north up, east left. Shows the same outer belt and central inner-belt emission, but with significantly poorer image quality due to a mismatch between the star and reference frames; the two rolls were not combined and roll 2 was used for the analysis."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-15",
  "plx_mas": 20.9306,
  "mags": {
   "B": 7.5,

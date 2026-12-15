@@ -5739,6 +5739,24 @@
    ]
   },
   {
+   "system": "waoph-6",
+   "image_id": "waoph-6_alma-b6-2021-clean",
+   "file": "images/waoph-6/waoph-6_alma-b6-2021-clean.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "waoph-6",
+   "image_id": "waoph-6_alma-b6-2025-clean",
+   "file": "images/waoph-6/waoph-6_alma-b6-2025-clean.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
    "system": "wispit-2",
    "image_id": "wispit-2_benisty26-cont088mm",
    "file": "images/wispit-2/wispit-2_benisty26-cont088mm.png",
@@ -5937,7 +5955,7 @@
    ]
   }
  ],
- "n_ok": 4153,
- "n_total": 4809,
+ "n_ok": 4155,
+ "n_total": 4813,
  "missing": []
 }
