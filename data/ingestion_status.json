@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-15 weekly digest (2026-12-04 to 12-15, 456 submissions): 13 hits, 3 papers ingested / 10 excluded (+12 records). Ingested 2612.17295 (Stadler et al., HD 34700A COM line maps, +8), 2612.07962 (Courtoux et al., HD 181327 JWST/MIRI F1140C rolls 1+2, +2), 2612.08397 (Viaux et al., WaOph 6 2021/2025 ALMA Band 6 continuum, +2). Excluded 10 (grain-dynamics model, GRAVITY exoplanet spectrum, VLTI visibility/modelling studies, comment, PDS 70 dynamics, XRISM/MIRI spectroscopy). Atlas 988 systems / 4818 records / 879 papers (added the three remaining Fig. 1 continuum panels and the two 12CO J=3-2 moment maps from Jiang et al. 2610.37792), 0 errors / 0 warnings.",
+ "updated": "2026-12-15 digest correction: 2611.13257 (Ferrer-Chavez et al., Nature 659, 58) had been missed by the matcher; diagnosed and fixed (added the '51 Eridani' alias; extended fresh_papers.py CTX with exoplanet/protoplanet/companion vocabulary). Ingested its FLIP 51 Eri b F410M and F430M panels (+2). Re-running the 53-day window surfaced 16 further hits: 4 under triage (2611.07034, 2201.05897, 2612.04001, 2611.14632) and 9 excluded. Atlas 988 systems / 4820 records / 880 papers, 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",

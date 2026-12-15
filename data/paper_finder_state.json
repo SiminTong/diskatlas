@@ -61255,5 +61255,65 @@
   "date": "2026-12-15",
   "title": "Evidence against local gravitational instability in the massive protoplanetary disk of WaOph 6",
   "reason": "Viaux et al. 2026 ALMA Band 6 continuum of WaOph 6: the 2021 and 2025 CLEAN images ingested (+2, waoph-6; new epochs showing the spiral rotated ~4.3 deg since 2017). The 2017 panel is a duplicate of existing records; residual-after-model, PV and channel maps excluded."
+ },
+ "2611.13257": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Imaging exoplanets below the telescope stability limit",
+  "reason": "Ferrer-Chavez et al. 2026 (Nature 659, 58) FLIP starlight-subtraction method: the 51 Eri b F430M panel is the first 4.3 um detection (SNR 6.3 vs no KLIP detection) and the F410M FLIP panel (SNR 14.2 vs 6.7 KLIP) is a distinct reduction - +2 records for 51-eri. HIP 65426 (F444W) and TYC 5899 (injected) panels excluded: same band/dataset already held, and a synthetic injection respectively. This paper was missed by the digest because (a) \"51 Eridani\" was not an alias of \"51 Eri\" and (b) the keyword gate required a disk/circumstellar context word that the abstract never uses; both fixed in fresh_papers.py / 51-eri alt_names."
+ },
+ "2612.01485": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Asteroseismology and spectropolarimetry of 61 Virginis",
+  "reason": "Asteroseismology and spectropolarimetry of the host star - stellar parameters, no sky-image panel of a disk/companion."
+ },
+ "2210.01155": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "A Pilot Survey of an M Dwarf Flare Star with Swift's UVOT",
+  "reason": "Swift UV flare monitoring of AU Mic - light curves, no disk images."
+ },
+ "2612.02752": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds",
+  "reason": "Astrometric/photometric search for cold giant planets - no sky-image panels."
+ },
+ "2612.02596": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Minimum radio signal in circumplanetary discs from the molecular plasma ...",
+  "reason": "Model of radio emission from circumplanetary discs - model predictions, no observations."
+ },
+ "2611.41912": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability ...",
+  "reason": "Spectroscopic/limb-asymmetry analysis - spectra, no sky images."
+ },
+ "2611.21468": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The JWST Sub-Jupiters Survey: Observed Sensitivities to the Wide-Separation ...",
+  "reason": "Survey sensitivity/contrast performance paper - no sky-image panels."
+ },
+ "2611.18912": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The JWST Sub-Jupiters Survey: The impact of a large JWST/NIRCam PSF library ...",
+  "reason": "PSF-library/method performance study - no sky-image panels."
+ },
+ "2611.09198": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "New optimisations for exact, scalable 2D Gaussian process inference, with ...",
+  "reason": "Gaussian-process inference methodology - no observations."
+ },
+ "2610.14801": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Mid-IR water-vapour seeing: implications for ELT/METIS high-contrast imaging",
+  "reason": "Atmospheric seeing study for future ELT/METIS - no observations."
  }
 }

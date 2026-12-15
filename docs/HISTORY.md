@@ -1531,3 +1531,30 @@ They are a distinct, much higher-resolution dataset from the 2017 12CO record, s
 The rest of Fig. 1 was then completed too: the Briggs r=0.5, 1.0 and 2.0 continuum panels
 (`ab-aur_alma088-r05/r10/r20-jiang26`, +3), so all four Fig. 1 panels plus both Fig. 2 panels are held.
 Atlas: 988 systems / 4818 image records / 879 papers.
+
+## 2026-12-15 — Digest gap: arXiv:2611.13257 (FLIP) was invisible to the matcher — fixed
+
+**Why it was missed.** `fresh_papers.py` requires either a target-name hit or a keyword hit.
+2611.13257 ("Imaging exoplanets below the telescope stability limit", Ferrer-Chavez et al., Nature
+659, 58; submitted 2026-11-09) failed **both** gates:
+1. **Name gate** — the abstract says "51 Eridani b", but the system's name is "51 Eri" and the
+   word-boundary regex (`(?![A-Za-z0-9])`) deliberately refuses to match "51 Eri" inside "51 Eridani".
+   "51 Eridani" was not in `alt_names`.
+2. **Keyword gate** — POS (imaging phrase) and FAC (JWST/NIRCam) fired, but CTX required a
+   disk/circumstellar word ("circumstellar", "protoplanetary", "debris disk", …). The abstract reports
+   a *companion* detection and never mentions a disk, so CTX was false and the paper was dropped.
+
+**Fixes applied**
+- `data/systems/51-eri.json`: added aliases "51 Eridani" and "51 Eridani A".
+- `backend-data/fresh_papers.py`: CTX extended with `exoplanet*|protoplanet*|exo-Earth|imaged companion|
+  planet companion|companion candidate(s)`, so companion-imaging papers qualify alongside disk papers.
+- Verified the matchers now fire on the paper's own text (target hit `51-eri`, POS+FAC+CTX true).
+
+**Ingested:** FLIP 51 Eri b **F430M** panel — the first 4.3 µm detection (SNR 6.3; KLIP gives no
+detection) — and the **F410M** FLIP panel (SNR 14.2 vs 6.7 for KLIP), +2 records. The HIP 65426
+F444W panel (same band/dataset already held from Carter 2023) and the TYC 5899 injected-planet panel
+were excluded.
+
+**Regression sweep:** re-running the widened matcher over 53 days (2,652 submissions) surfaced 16
+previously invisible hits beyond this paper; 9 are clear exclusions, 4 are under triage.
+Atlas: 988 systems / 4820 image records / 880 papers.
