@@ -61177,5 +61177,71 @@
   "date": "2026-12-04",
   "title": "Rapid Protoplanetary Disk Evolution and Debris Disk Formation in Taurus-Auriga",
   "reason": "Lovell et al. 2026 SMA 1.3 mm survey: the dedicated detection panels ingested (+3: IRAS 04278+2253, 2MASS J04355949+2238291, HD 31305 B; new systems for the first two and hd-31305). The ~50 class III non-detection panels were excluded (stars without circumstellar dust); two further detections without dedicated panels (J04333278+1800436, IRAS 04429+1550) are noted for follow-up."
+ },
+ "2612.17879": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Stardust: small dust grain dynamics in debris discs",
+  "reason": "1-D dynamical and radiative-transfer model of grain dynamics (Poynting-Robertson vs collisions) - model predictions, no observations."
+ },
+ "2612.15195": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Sub-Solar 12CO/13CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI",
+  "reason": "GRAVITY K-band spectroscopy of the exoplanet atmosphere - spectroscopy, no sky-image panels."
+ },
+ "2612.16662": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The evolving inner discs of two FUor objects with optical interferometry",
+  "reason": "VLTI/AMBER and GRAVITY visibilities and SED modelling of V883 Ori and V646 Pup; the only image is an ALMA Band 6 image reproduced from Cieza et al. 2016 (already in the atlas) plus model images."
+ },
+ "2612.13800": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Comment on \"No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk\"",
+  "reason": "Comments/replies on the IM Lup spiral pattern-speed analysis - no new observations or sky images."
+ },
+ "2612.13420": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution",
+  "reason": "VLTI/MATISSE visibilities, SEDs and RADMC-3D synthetic model images - no observed sky-image panels."
+ },
+ "2612.13102": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "PDS70: A Scaled Version of the Early Solar System",
+  "reason": "Dynamical/architectural comparison of the PDS 70 system with the early solar system - no new observations."
+ },
+ "2612.12413": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+  "reason": "Near-IR interferometric survey of 13 Herbig stars: visibility/closure-phase fits, parameter tables and synthetic PMOIRED model images - no reconstructed sky images."
+ },
+ "2612.07190": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Ionization Signature of Circumstellar Material around the Class I Protostar Elias 29 Probed by XRISM/Resolve Fe K-alpha Spectroscopy",
+  "reason": "XRISM X-ray spectroscopy of Elias 29 - spectra only, no sky-image panels."
+ },
+ "2609.25784": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Molecular mapping of an exoplanet with JWST: Detection of NH3 and HCN in the temperate super-Jupiter Epsilon Indi Ab",
+  "reason": "JWST/MIRI MRS spectroscopy of Epsilon Indi Ab - spectra/atmospheric retrieval, no imaging panels."
+ },
+ "2612.16995": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The inner gaseous disc of the massive young stellar object M8E IR: spatially resolved Br-gamma, Na I, and CO emission with VLTI",
+  "reason": "VLTI/PIONIER and GRAVITY visibilities, spectra and geometric/LTE models of M8E IR - no reconstructed sky-image panels."
+ },
+ "2612.17295": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+  "reason": "Stadler et al. 2026 ALMA Band 6 COM survey: Fig. 2 moment-0 and moment-8 maps of p-H2CO (three transitions) and CH3OH 4(2)-3(1) ingested (+8 records, hd-34700); spectra, rotational diagrams, channel maps and flux-mask panels excluded."
  }
 }

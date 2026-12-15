@@ -1512,3 +1512,13 @@ Final atlas after the catch-up: **988 systems / 4796 image records / 876 papers*
 **Correction (2026-12-05):** 51 Eri Fig. 1 was completed — the five GRAVITY/GRAVITY+ χ²(no planet) − χ²(planet)
 detection maps (2022-01-23, 2022-09-15, 2024-11-15, 2024-12-18, 2025-10-03) were added alongside the SPHERE K1
 panel, +5 records. Atlas: 988 systems / 4801 image records / 876 papers.
+
+## 2026-12-15 — Weekly digest (2026-12-04 → 12-15: 13 hits, 1 ingested / 10 excluded — in progress)
+
+`fresh_papers.py --days 11` over 456 astro-ph.EP/SR submissions. **2612.17295** (Stadler et al.,
+HD 34700A methanol and formaldehyde line detections): Fig. 2 moment-0 and moment-8 maps of three
+p-H2CO transitions and CH3OH 4(2)-3(1) ingested (+8 records). Excluded 10 papers (grain-dynamics
+models, GRAVITY exoplanet spectra, VLTI visibility/modelling studies, a comment, X-ray and MIRI
+spectroscopy, PDS 70 dynamics). Two in-scope papers are still being cropped (2612.07962 HD 181327
+JWST/MIRI F1140C; 2612.08397 WaOph 6 2021/2025 continuum). Atlas: 988 systems / 4809 image
+records / 877 papers.
