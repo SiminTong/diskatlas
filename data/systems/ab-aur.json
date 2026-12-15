@@ -1102,10 +1102,54 @@
     "bibcode": "2024RNAAS...8..146C"
    },
    "note": "Reprocessed Keck/NIRC2 narrow-band Pa-beta image (1.29 um, 50 ADI frames, 16.7 min) of the Biddle et al. 2024 data. No >=5-sigma point source is detected; only a ~2-2.5-sigma extended signal remains near the expected AB Aur b position [E,N] ~ [-0.04\",-0.60\"]. This panel documents the disputed status of AB Aur b: a re-detection in SCExAO/CHARIS Pa-beta but not in ground-layer-AO NIRC2 Pa-beta."
+  },
+  {
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1300,
+   "technique": "interferometry",
+   "content": "line",
+   "epoch": "2023",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "image_id": "ab-aur_alma12co32-mom0-jiang26",
+   "file": "images/ab-aur/ab-aur_alma12co32-mom0-jiang26.png",
+   "wavelength_label": "12CO J=3-2 integrated intensity (moment-0 map; 30 mas; spiral arms and cavity)",
+   "credit": "Jiang et al. 2026, Fig. 2 left (crop)",
+   "note": "ALMA 12CO J=3-2 moment-0 map of the AB Aur disk at ~30 mas resolution (same 2022.1.01360.S dataset as the 0.88 mm continuum record). Shows the CO spiral arms and cavity; overlaid symbols mark proposed point-like sources and inferred dynamical perturbers (B20 f1/f2, B26 f3/H-alpha/CO, T17 P1/P2, K26 CO, AB Aur b). Distinct (30 mas, 2023) from the existing low-resolution 2017 12CO record (arXiv 1704.02699)."
+  },
+  {
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1300,
+   "technique": "interferometry",
+   "content": "line",
+   "epoch": "2023",
+   "paper": {
+    "first_author": "Jiang",
+    "year": 2026,
+    "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
+    "journal": "ApJL 1012, L5",
+    "arxiv": "2610.37792",
+    "bibcode": "2026ApJ.1012L...5J"
+   },
+   "image_id": "ab-aur_alma12co32-mom1-jiang26",
+   "file": "images/ab-aur/ab-aur_alma12co32-mom1-jiang26.png",
+   "wavelength_label": "12CO J=3-2 intensity-weighted velocity (moment-1 map; v_LSR 2-9 km/s)",
+   "credit": "Jiang et al. 2026, Fig. 2 right (crop)",
+   "note": "ALMA 12CO J=3-2 moment-1 velocity map (v_LSR colour scale 2-9 km/s) of the AB Aur disk at ~30 mas resolution, same dataset as the 0.88 mm continuum record. Shows the Keplerian-like rotation pattern with the proposed companion locations overlaid. Distinct from the existing 2017 12CO record."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-15",
  "plx_mas": 6.4127,
  "mags": {
   "U": 7.2,

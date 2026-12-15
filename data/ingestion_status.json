@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-15 weekly digest (2026-12-04 to 12-15, 456 submissions): 13 hits, 3 papers ingested / 10 excluded (+12 records). Ingested 2612.17295 (Stadler et al., HD 34700A COM line maps, +8), 2612.07962 (Courtoux et al., HD 181327 JWST/MIRI F1140C rolls 1+2, +2), 2612.08397 (Viaux et al., WaOph 6 2021/2025 ALMA Band 6 continuum, +2). Excluded 10 (grain-dynamics model, GRAVITY exoplanet spectrum, VLTI visibility/modelling studies, comment, PDS 70 dynamics, XRISM/MIRI spectroscopy). Atlas 988 systems / 4813 records / 879 papers, 0 errors / 0 warnings.",
+ "updated": "2026-12-15 weekly digest (2026-12-04 to 12-15, 456 submissions): 13 hits, 3 papers ingested / 10 excluded (+12 records). Ingested 2612.17295 (Stadler et al., HD 34700A COM line maps, +8), 2612.07962 (Courtoux et al., HD 181327 JWST/MIRI F1140C rolls 1+2, +2), 2612.08397 (Viaux et al., WaOph 6 2021/2025 ALMA Band 6 continuum, +2). Excluded 10 (grain-dynamics model, GRAVITY exoplanet spectrum, VLTI visibility/modelling studies, comment, PDS 70 dynamics, XRISM/MIRI spectroscopy). Atlas 988 systems / 4815 records / 879 papers (added the two 12CO J=3-2 moment maps from Jiang et al. 2610.37792), 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",

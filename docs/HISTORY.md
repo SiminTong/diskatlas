@@ -1522,3 +1522,10 @@ models, GRAVITY exoplanet spectra, VLTI visibility/modelling studies, a comment,
 spectroscopy, PDS 70 dynamics). Completed: 2612.07962 (Courtoux et al., HD 181327 JWST/MIRI F1140C rolls 1 and 2, +2) and 2612.08397
 (Viaux et al., WaOph 6 ALMA Band 6 2021 and 2025 CLEAN images, +2; the 2017 panel is a duplicate).
 Atlas: 988 systems / 4813 image records / 879 papers.
+
+**Correction (2026-12-15, later):** arXiv:2610.37792 (Jiang et al., AB Aur 0.88 mm CPD search) — the paper
+was ingested on 2026-12-04 (continuum record `ab-aur_alma088-jiang26`), not missed; but its Fig. 2
+12CO J=3-2 moment-0 and moment-1 maps (30 mas, 2023 dataset) had been skipped as "line already covered".
+They are a distinct, much higher-resolution dataset from the 2017 12CO record, so both were added:
+`ab-aur_alma12co32-mom0-jiang26` and `ab-aur_alma12co32-mom1-jiang26` (+2 records).
+Atlas: 988 systems / 4815 image records / 879 papers.
