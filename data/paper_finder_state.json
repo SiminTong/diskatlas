@@ -61356,5 +61356,28 @@
   "targets": [
    "HD 32297"
   ]
+ },
+ "2001A&A...372L..61M": {
+  "date": "2026-12-15",
+  "title": "Asymmetries in the HD 141569 circumstellar disk",
+  "status": "excluded",
+  "reason": "no accessible copy: SciX marks A&A PUB_OPENACCESS but aanda.org is DataDome-blocked (403); no arXiv; no ADS scan; skipped by maintainer",
+  "targets": [
+   "HD 141569"
+  ]
+ },
+ "2010PASJ...62..347F": {
+  "date": "2026-12-15",
+  "title": "Subaru Near-Infrared Imaging of Herbig Ae Stars",
+  "status": "excluded",
+  "reason": "paywalled PASJ (OUP); no arXiv; no SciX free version; skipped by maintainer",
+  "targets": [
+   "HD 100546",
+   "AB Aur",
+   "HD 142527",
+   "HD 150193",
+   "HD 163296",
+   "HD 169142"
+  ]
  }
 }
