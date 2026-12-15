@@ -1566,3 +1566,21 @@ per filter F250M/F300M/F356W/F410M/F444W/F1140C/F1550C, +7) and **2611.14632** (
 only an *injected* Δm=9.4 fake companion, no real detection), 2612.04001 (radiative-transfer
 simulations) and the remaining survey/model/spectroscopy papers. Atlas: 988 systems / 4832 image
 records / 882 papers.
+
+## 2026-12-15 — Target-side literature audit + triaged-pass backlog check
+
+Ran `backend-data/system_audit.py` over all 988 systems (fresh ADS queries
+where the cache was missing) and cross-checked the July `triaged-pass` backlog
+(933 papers marked triaged-pass but never ingested). 1,192 undispositioned
+candidate papers remain (402 fresh-audit, 790 backlog), spread over 215 systems
+with fresh-audit gaps. Highest-citation gaps include IM Lup/My Lup (Ansdell+2016
+ALMA Lupus survey, 641 cites), beta Pic (GPI first light 553), HD 163296
+(Flaherty+2015/2017, Rosenfeld+2013, MAPS IV), TW Hya, HD 142527, LkCa 15, PDS 70,
+2M1207 (Chauvin+2005), GG Tau, GQ Lup.
+
+Started closing the confirmed gaps: added LkCa 15 SPHERE/ZIMPOL optical PDI
+(Thalmann+2015, arXiv:1507.03587, Fig. 1), HD 32297 Palomar WCS/FQPM Ks image
+(Mawet+2009, 2009ApJ...702L..47M, Fig. 1), and beta Pic b's discovery L' image
+(Lagrange+2009, arXiv:0811.3583, Fig. 1). Two other confirmed misses could not be
+sourced (publisher blocks): Mouillet+2001 A&A 372 L61 (HD 141569) and
+Fukagawa+2010 PASJ 62 347. validate 0/0.

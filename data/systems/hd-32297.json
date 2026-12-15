@@ -811,10 +811,32 @@
     "bibcode": "2023A&A...672A.114R"
    },
    "epoch": "2007-10-03"
+  },
+  {
+   "image_id": "hd-32297_palomar-wcs2009",
+   "type": "disk_scattered",
+   "facility": "Palomar 5-m Hale Telescope",
+   "instrument": "WCS/FQPM coronagraph (1.6 m subaperture)",
+   "wavelength_um": 2.16,
+   "wavelength_label": "Ks 2.16 um scattered light (phase-mask coronagraph; first Ks image of the disk)",
+   "technique": "coronagraphy",
+   "survey": null,
+   "credit": "Mawet et al. 2009, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Mawet",
+    "year": 2009,
+    "title": "Imaging the Debris Disk of HD 32297 with a Phase-Mask Coronagraph at High Strehl Ratio",
+    "journal": "ApJ 702, L47",
+    "arxiv": null,
+    "bibcode": "2009ApJ...702L..47M"
+   },
+   "file": "images/hd-32297/hd-32297_palomar-wcs2009.png",
+   "epoch": "2008-11-07",
+   "content": "continuum"
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-15",
  "plx_mas": 7.7081,
  "mags": {
   "B": 8.32,

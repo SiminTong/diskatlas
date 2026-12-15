@@ -1049,10 +1049,32 @@
    },
    "epoch": "2012-08-28",
    "note": "ALMA Cycle 0 program 2011.0.00724.S; zero-moment 12CO J=6-5 (691.473 GHz) map, cropped from the center panel of Fig. 1."
+  },
+  {
+   "image_id": "lkca-15_sphere-zimpol2015",
+   "type": "disk_scattered",
+   "facility": "VLT-SPHERE",
+   "instrument": "ZIMPOL (PDI)",
+   "wavelength_um": 0.74,
+   "wavelength_label": "R' 590-890 nm optical imaging polarimetry (Qphi/Uphi; panels a-d)",
+   "technique": "PDI",
+   "survey": null,
+   "credit": "Thalmann et al. 2015, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Thalmann",
+    "year": 2015,
+    "title": "Optical Imaging Polarimetry of the LkCa 15 Protoplanetary Disk with SPHERE ZIMPOL",
+    "journal": "ApJ 808, L41",
+    "arxiv": "1507.03587",
+    "bibcode": "2015ApJ...808L..41T"
+   },
+   "file": "images/lkca-15/lkca-15_sphere-zimpol2015.png",
+   "epoch": "2015-02",
+   "content": "continuum"
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-15",
  "plx_mas": 6.3619,
  "mags": {
   "B": 13.01,

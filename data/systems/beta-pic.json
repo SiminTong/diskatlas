@@ -1514,10 +1514,32 @@
     "bibcode": "2026arXiv260930111A"
    },
    "note": "SNR map (log scale, 1 to >100) of the median-combined 2012-2025 STIS image of the beta Pic disk; SNR exceeds 100 between 50 and 200 au projected separation, peaks above 400 near 100 au, and stays above ~10 in the outer disk where the disk is traced to ~500 au. Right panel of Fig. A1 (the companion left panel is the number-of-images-per-pixel map)."
+  },
+  {
+   "image_id": "beta-pic_naco2009",
+   "type": "planet",
+   "facility": "VLT-NACO",
+   "instrument": "NACO",
+   "wavelength_um": 3.8,
+   "wavelength_label": "L' 3.8 um; discovery image of planet b (beta Pic minus HR 2435 PSF)",
+   "technique": "PSF subtraction",
+   "survey": null,
+   "credit": "Lagrange et al. 2009, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Lagrange",
+    "year": 2009,
+    "title": "A probable giant planet imaged in the beta Pictoris disk. VLT/NaCo deep L'-band imaging",
+    "journal": "A&A 493, L21",
+    "arxiv": "0811.3583",
+    "bibcode": "2009A&A...493L..21L"
+   },
+   "file": "images/beta-pic/beta-pic_naco2009.png",
+   "epoch": "2003-11",
+   "content": "continuum"
   }
  ],
  "notes": "Original 1984 discovery image (Smith & Terrile, Las Campanas coronagraph) predates arXiv; add if desired.",
- "last_updated": "2026-10-01",
+ "last_updated": "2026-12-15",
  "plx_mas": 50.9307,
  "mags": {
   "U": 4.13,
