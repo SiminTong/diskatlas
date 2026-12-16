@@ -483,7 +483,7 @@
     "bibcode": "2026arXiv261200183L"
    },
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: T Cha. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
-   "survey": "MUSE-Halpha"
+   "survey": "MUSE-Li"
   }
  ],
  "notes": "Transition disk with a large gap (~30 au); highly inclined (~69 deg) with east-west scattered-light asymmetry. A point source at 3.5\" from the star (Pohl et al. 2017) was found NOT to be co-moving, ruling it out as a bound companion; no companion candidate with mass >~8.5 Mjup found between 0.1-0.3\".",

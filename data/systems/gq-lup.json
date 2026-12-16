@@ -531,7 +531,7 @@
     "bibcode": "2026arXiv261200183L"
    },
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: GQ Lup. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
-   "survey": "MUSE-Halpha"
+   "survey": "MUSE-Li"
   },
   {
    "image_id": "gq-lup_muse-ha-snr-li26",
@@ -554,7 +554,7 @@
     "bibcode": "2026arXiv261200183L"
    },
    "note": "MUSE H-alpha signal-to-noise map (three-channel stack) from the 60-disk census: GQ Lup b recovered at SNR 26.5 in H-alpha. Yellow star = stellar position, grey region = excluded inner area, white circle = detected point source, inset = extracted H-alpha spectrum with maximum spectral SNR.",
-   "survey": "MUSE-Halpha"
+   "survey": "MUSE-Li"
   }
  ],
  "notes": null,
