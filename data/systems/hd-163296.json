@@ -1799,7 +1799,8 @@
     "arxiv": "2612.00183",
     "bibcode": "2026arXiv261200183L"
    },
-   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 163296. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 163296. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Halpha"
   }
  ],
  "notes": null,

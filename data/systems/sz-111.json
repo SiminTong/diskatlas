@@ -133,7 +133,8 @@
     "arxiv": "2612.00183",
     "bibcode": "2026arXiv261200183L"
    },
-   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: Sz 111. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: Sz 111. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Halpha"
   }
  ],
  "notes": "SPHERE/IRDIS H-band polarimetric image, from program 099.C-0891 (PI Benisty). Shows a relatively inclined disk with a P.A. of 45 deg; disk brightness decreases inward of 0.2 arcsec down to the coronagraph, indicating a possible cavity of ~30 au radius (Garufi et al. 2026).",
