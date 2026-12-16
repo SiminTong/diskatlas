@@ -487,10 +487,32 @@
     "bibcode": "2026ApJ..1006..232Y"
    },
    "note": null
+  },
+  {
+   "image_id": "v1094-sco_muse-ha-li26",
+   "file": "images/v1094-sco/v1094-sco_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2019-04-14",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: V1094 Sco. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
   }
  ],
  "notes": "AUTO-CREATED from staging - fill metadata & coords Added 2026-07-08 (AGE-PRO ALMA, Vioque+2025 resolved).",
- "last_updated": "2026-09-11",
+ "last_updated": "2026-12-16",
  "plx_mas": null,
  "mags": null
 }

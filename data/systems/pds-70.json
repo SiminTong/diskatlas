@@ -1429,10 +1429,54 @@
    },
    "epoch": "2023",
    "note": "Intensity-weighted velocity (moment 1, 3 sigma clipped) map of C17O J=3-2 in the PDS 70 disk from ALMA project 2022.1.01477.S Band 7 (combined SB/LB EBs 2023-01-23 through 2023-11-28; same cube as the C17O moment 0; velocity range 1.5-12.0 km/s; colourbar in km/s). Shows an ordered north-south velocity gradient following Keplerian rotation, confirming the line emission is associated with the PDS 70 disk. Beam bottom left, 20 au scale bar bottom right."
+  },
+  {
+   "image_id": "pds-70_muse-ha-li26",
+   "file": "images/pds-70/pds-70_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2018-06-20",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: PDS 70. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
+  },
+  {
+   "image_id": "pds-70_muse-ha-snr-li26",
+   "file": "images/pds-70/pds-70_muse-ha-snr-li26.png",
+   "type": "planet",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm SNR map; PDS 70 b (SNR 12.0) and PDS 70 c (SNR 6.4) recovered in H-alpha",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2018-06-20",
+   "credit": "Li et al. 2026, Fig. 2 (left panel, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha signal-to-noise map (three-channel stack) from the 60-disk census: PDS 70 b (SNR 12.0) and PDS 70 c (SNR 6.4) recovered in H-alpha. Yellow star = stellar position, grey region = excluded inner area, white circle = detected point source, inset = extracted H-alpha spectrum with maximum spectral SNR."
   }
  ],
  "notes": "The only system with two confirmed planets caught in formation inside its disk cavity (Keppler+2018; Haffert+2019).",
- "last_updated": "2026-12-15",
+ "last_updated": "2026-12-16",
  "plx_mas": 8.8975,
  "mags": {
   "B": 13.42,

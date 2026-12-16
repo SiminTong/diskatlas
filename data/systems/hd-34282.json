@@ -384,10 +384,32 @@
     "bibcode": "2026arXiv261200183L"
    },
    "note": "MUSE H-alpha starlight-subtracted SNR map (three channels centred on 6561.50, 6562.75 and 6564.00 A; 2019 Nov 13, 80 s x 24, FWHM 67 mas). The new companion candidate CC1 is detected at 227 +/- 25 mas (70.2 +/- 7.7 au), PA 122 +/- 6 deg, peak SNR 5.3, and shows a distinct line-like H-alpha excess. Archival VLT/SPHERE H23 and NACO L' images show a brightness enhancement at the same position. Candidate only, not confirmed; the panel is an SNR map rather than a flux-calibrated image."
+  },
+  {
+   "image_id": "hd-34282_muse-ha-li26",
+   "file": "images/hd-34282/hd-34282_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2019-11-13",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 34282. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-16",
  "plx_mas": 3.2403,
  "mags": {
   "U": 10.19,

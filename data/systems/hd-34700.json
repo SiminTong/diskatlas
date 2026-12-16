@@ -817,10 +817,32 @@
    },
    "epoch": "2022-10-09",
    "note": "CH3OH 4(2)-3(1) peak intensity (moment 8) map of the methanol (CH3OH), the simplest complex organic molecule (COM) in the HD 34700A circumbinary disk at 218.44006 GHz (ALMA Band 6, 218 GHz contSPW). Genuine line detection (peak SNR 7.8 in Table 3; detected via Keplerian-shifted stacked spectrum >3 sigma_MAD and matched-filter response >5 sigma_resp; integrated flux 17.2 +/- 3.7 mJy km/s). White dotted contours: ALMA 1.3 mm continuum; black contours 3 sigma dashed and [5,7,10,15,25] sigma solid; beam ellipse lower-left; 100 au scale bar lower-right. Seven-channel (~10 km/s) moment map; panel (h) of Fig. 2."
+  },
+  {
+   "image_id": "hd-34700_muse-ha-li26",
+   "file": "images/hd-34700/hd-34700_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2019-12-29",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 34700. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-15",
+ "last_updated": "2026-12-16",
  "plx_mas": 2.8532,
  "mags": {
   "U": 9.75,

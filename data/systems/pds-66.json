@@ -598,10 +598,32 @@
     "bibcode": "2026ApJ...999L..22Y"
    },
    "epoch": "2024-05"
+  },
+  {
+   "image_id": "pds-66_muse-ha-li26",
+   "file": "images/pds-66/pds-66_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2023-04-21",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: PDS 66. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
   }
  ],
  "notes": "ALMA 3mm reveals a ring + 2 gaps invisible at shorter wavelengths; a young gas giant is inferred (not imaged) from Gaia astrometry + disk structure (Ribas et al. 2025, arXiv 2507.11612). MP Mus (PDS 66 field neighbour; = CPD-68 1894, K1Ve): a relatively old (~7-17 Myr) but still gas-rich, near-face-on accreting disk. Added 2026-07-09 to complete the Schneider et al. 2014 STIS GO-12228 gallery (item was the one detected disk absent from the atlas).",
- "last_updated": "2026-07-11",
+ "last_updated": "2026-12-16",
  "plx_mas": 10.2152,
  "mags": {
   "B": 11.38,

@@ -189,10 +189,32 @@
    },
    "epoch": "2018-2019",
    "note": "Continuum-subtracted CLEAN image of the CS v=0 J=3-2 line (146.969 GHz) at 3 km/s; the line is detected over ~3-5 km/s with a peak of 2.11 mJy/beam (6.5 sigma). Same ALMA Band 4 dataset (project 2018.1.01020.S; 2018 short-baseline + 2019 long-baseline) as the 2.1 mm continuum record."
+  },
+  {
+   "image_id": "sz-91_muse-ha-li26",
+   "file": "images/sz-91/sz-91_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2021-03-09",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: SZ 91. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label)."
   }
  ],
  "notes": "AUTO-CREATED from staging - fill metadata & coords",
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-16",
  "plx_mas": 6.2738,
  "mags": {
   "B": 16.25,

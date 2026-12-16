@@ -1584,3 +1584,16 @@ Started closing the confirmed gaps: added LkCa 15 SPHERE/ZIMPOL optical PDI
 (Lagrange+2009, arXiv:0811.3583, Fig. 1). Two other confirmed misses could not be
 sourced (publisher blocks): Mouillet+2001 A&A 372 L61 (HD 141569) and
 Fukagawa+2010 PASJ 62 347. validate 0/0.
+
+## 2026-12-16 — 2612.00183 (Li et al. MUSE H-alpha census) completed: Fig. 2 + Fig. A3
+
+The paper had only the HD 34282 CC1 panel (Fig. 3a). Added the rest of the published sky-image panels:
+- **Fig. 2** — Hα SNR maps of the recovered companions: PDS 70 b (SNR 12.0) + c (6.4), GQ Lup b (26.5) and
+  CS Cha B (6.8) (+3 records).
+- **Fig. A3** — the 60-target MUSE Hα starlight-subtracted gallery, one record per target (+60). Six
+  systems were new: BM Cha, V1000 Tau, DZ Cha, CW Cha, V1321 Tau and PDS 99 (= V* V721 CrA); Elias 2-20
+  and Elias 2-24 were matched to `elias-20` / `elias-24` by alias. Epochs are the per-target MUSE dates
+  from the paper's observing log.
+Also switched the SIMBAD endpoint used by the fetch tooling (`gen_fetch_script.py`, `fetch_sources.sh`,
+`backend-data/README.md`) to the Harvard mirror `simbad.cfa.harvard.edu` after the CDS host went down.
+Atlas: 994 systems / 4898 image records / 884 papers.

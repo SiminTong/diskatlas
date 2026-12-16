@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-15 digest correction (final): the widened matcher surfaced 16 hits. Ingested 2611.13257 (FLIP 51 Eri, +2), 2611.07034 (HIP 65426 ERS re-reduction, +7), 2611.14632 (PDS 70 ALMA, +5); excluded 13 papers (incl. 2201.05897 Altair injected-companion demo and 2612.04001 simulations). Atlas 988 systems / 4832 records / 882 papers, 0 errors / 0 warnings.",
+ "updated": "2026-12-16: completed the Li et al. 2612.00183 MUSE H-alpha census ingest - Fig. 2 (PDS 70 b/c, GQ Lup b, CS Cha B SNR maps, +3) and Fig. A3 (60-target H-alpha gallery, +60; 6 new systems) added to the earlier HD 34282 panel (+1) = 64 records. SIMBAD URLs in the fetch tooling switched to the Harvard mirror (simbad.cfa.harvard.edu). Atlas 994 systems / 4898 records / 884 papers, 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",
