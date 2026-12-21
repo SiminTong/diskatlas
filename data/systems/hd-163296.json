@@ -1801,10 +1801,54 @@
    },
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 163296. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
    "survey": "MUSE-Li"
+  },
+  {
+   "image_id": "hd-163296_alma-band1-tclean",
+   "file": "images/hd-163296/hd-163296_alma-band1-tclean.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 1",
+   "wavelength_um": 6600,
+   "wavelength_label": "6.6 mm continuum (ALMA Band 1, 0.31\"x0.24\" beam; tclean Briggs robust 0.5; B67/B100 rings + unresolved inner source)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "credit": "Miley et al. 2026, Fig. 1 (crop: top tclean panel)",
+   "paper": {
+    "first_author": "Miley",
+    "year": 2026,
+    "title": "Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc",
+    "journal": "arXiv e-prints",
+    "arxiv": "2612.21925",
+    "bibcode": "2026arXiv261221925M"
+   },
+   "note": "First ALMA Band 1 (6.6 mm) continuum image of HD 163296 (project 2022.A.00035.S; 12 executions 2023-09-18 to 2023-11-23, 459 min on source). tclean with Briggs weighting robust 0.5 (Hogbom), restoring beam 0.31\"x0.24\" at PA 64 deg, rms 4.5 uJy/beam. Shows the B67 and B100 rings, unresolved inner (<~20 au) emission with a non-thermal contribution, and a tentative 55 au crescent; peak 2.6 mJy/beam, integrated flux 6.9+-0.1 mJy (R90 1.15\"). Top panel of Fig. 1. New wavelength band for hd-163296 (no prior Band 1/6.6 mm record); existing mm-cm records are ALMA Bands 3-9, SMA, PdBI and VLA 7 mm."
+  },
+  {
+   "image_id": "hd-163296_alma-band1-gpuvmem",
+   "file": "images/hd-163296/hd-163296_alma-band1-gpuvmem.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 1",
+   "wavelength_um": 6600,
+   "wavelength_label": "6.6 mm continuum (ALMA Band 1, 0.31\"x0.24\" beam; gpuvmem maximum-entropy; B67/B100 rings + unresolved inner source)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2023",
+   "credit": "Miley et al. 2026, Fig. 1 (crop: middle gpuvmem panel)",
+   "paper": {
+    "first_author": "Miley",
+    "year": 2026,
+    "title": "Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc",
+    "journal": "arXiv e-prints",
+    "arxiv": "2612.21925",
+    "bibcode": "2026arXiv261221925M"
+   },
+   "note": "ALMA Band 1 (6.6 mm) continuum image of HD 163296 reconstructed with gpuvmem maximum-entropy (entropy parameter lambda_e=0.0001) from the same concatenated 2023 dataset (project 2022.A.00035.S; 12 executions 2023-09-18 to 2023-11-23), restored with the Briggs robust 0.5 beam (0.31\"x0.24\", PA 64 deg); rms 4.5 uJy/beam, integrated flux 7.2+-0.1 mJy, R90 1.28\". Same morphology as the tclean panel: B67 and B100 rings, unresolved inner source, tentative 55 au crescent. Middle panel of Fig. 1 (caption labels it Middle; body text once calls it bottom panel, but bottom is the uv-coverage plot). Independent reduction of the same Band 1 dataset as hd-163296_alma-band1-tclean; new band for hd-163296."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-16",
+ "last_updated": "2026-12-21",
  "plx_mas": 9.9043,
  "mags": {
   "U": 7.0,

@@ -2827,6 +2827,15 @@
    ]
   },
   {
+   "system": "hd-163296",
+   "image_id": "hd-163296_alma-band1-gpuvmem",
+   "file": "images/hd-163296/hd-163296_alma-band1-gpuvmem.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
    "system": "hd-169142",
    "image_id": "hd-169142_seeds",
    "file": "images/hd-169142/hd-169142_seeds.png",
@@ -2851,6 +2860,24 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(white)"
+   ]
+  },
+  {
+   "system": "hd-169142",
+   "image_id": "hd-169142_yoshida26-b6",
+   "file": "images/hd-169142/hd-169142_yoshida26-b6.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "hd-169142",
+   "image_id": "hd-169142_yoshida26-co21-mom0",
+   "file": "images/hd-169142/hd-169142_yoshida26-co21-mom0.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -4327,15 +4354,6 @@
    ]
   },
   {
-   "system": "pds-99",
-   "image_id": "pds-99_muse-ha-li26",
-   "file": "images/pds-99/pds-99_muse-ha-li26.png",
-   "ar": 1.01,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
    "system": "per-emb-20",
    "image_id": "per-emb-20_alma1-2mm",
    "file": "images/per-emb-20/per-emb-20_alma1-2mm.png",
@@ -5082,6 +5100,15 @@
    ]
   },
   {
+   "system": "v721-cra",
+   "image_id": "v721-cra_muse-ha-li26",
+   "file": "images/v721-cra/v721-cra_muse-ha-li26.png",
+   "ar": 1.01,
+   "flags": [
+    "GUTTER_EDGE:L(white)"
+   ]
+  },
+  {
    "system": "v807-tau",
    "image_id": "v807-tau_nirc2-h-2008",
    "file": "images/v807-tau/v807-tau_nirc2-h-2008.png",
@@ -5334,7 +5361,7 @@
    ]
   }
  ],
- "n_ok": 4309,
- "n_total": 4898,
+ "n_ok": 4315,
+ "n_total": 4907,
  "missing": []
 }

@@ -1597,3 +1597,26 @@ The paper had only the HD 34282 CC1 panel (Fig. 3a). Added the rest of the publi
 Also switched the SIMBAD endpoint used by the fetch tooling (`gen_fetch_script.py`, `fetch_sources.sh`,
 `backend-data/README.md`) to the Harvard mirror `simbad.cfa.harvard.edu` after the CDS host went down.
 Atlas: 994 systems / 4898 image records / 884 papers.
+
+## 2026-12-21 — Weekly digest (2026-12-15 → 12-21: 10 hits, 4 ingested / 6 excluded; +9 records)
+
+`fresh_papers.py --days 7` over 277 astro-ph.EP/SR submissions.
+
+**Ingested**
+- **2612.26862** Viscardi et al. — first VLA Ka-band (9.1 mm) continuum image of GM Aur at 70 mas (B40 ring,
+  compact stellar source, SW asymmetry; +1). ALMA Band 6/4 panels are re-images of data already held.
+- **2612.21925** Miley et al. — first ALMA Band 1 (6.6 mm) images of HD 163296: tclean and gpuvmem
+  reconstructions (+2). New 6.6 mm coverage for hd-163296.
+- **2612.24344** Yoshida et al. — HD 169142 Band 6 1.3 mm continuum and 12CO J=2−1 moment-0 (+2); the
+  filtered CO map (Fig. 7) and posterior plots excluded.
+- **2612.23150** Mullin et al. — JWST/NIRCam F200W and F444W coronagraphic images in ADI and RDI (+4).
+  The kink-predicted planet is NOT detected; CC1 is an unconfirmed 5.3σ F200W ADI candidate with no F444W
+  detection; the disk scattered-light rings are resolved.
+
+**Excluded** — 1803.06896 (history of transit searches), 2612.26291 (DQ Tau inner-disk modelling), 2612.19453
+(Mira variable), 1803.08745 (SPIRou instrument), 2612.25445 (Kepler-12b cloud modelling), 2612.24775 (JWST
+NIRSpec jet/outflow maps of SMM3).
+
+**Fix:** the 2026-12-16 ingest had created `pds-99`, duplicating the existing `v721-cra` (same star, sep 0.0″);
+the MUSE Hα record was moved to `v721-cra`, "PDS 99" added as alias, and the duplicate system removed.
+Atlas: 993 systems / 4907 image records / 888 papers.

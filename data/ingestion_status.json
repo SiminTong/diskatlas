@@ -1,6 +1,6 @@
 {
  "_doc": "Per-survey ingestion state. entries/coords/images: done|partial|todo. Update on every ingest.",
- "updated": "2026-12-16: completed the Li et al. 2612.00183 MUSE H-alpha census ingest - Fig. 2 (PDS 70 b/c, GQ Lup b, CS Cha B SNR maps, +3) and Fig. A3 (60-target H-alpha gallery, +60; 6 new systems) added to the earlier HD 34282 panel (+1) = 64 records. SIMBAD URLs in the fetch tooling switched to the Harvard mirror (simbad.cfa.harvard.edu). Atlas 994 systems / 4898 records / 884 papers, 0 errors / 0 warnings.",
+ "updated": "2026-12-21 weekly digest (2026-12-15 to 12-21, 277 submissions): 10 hits, 4 papers ingested / 6 excluded (+9 records, no new systems). Ingested Viscardi et al. 2612.26862 (GM Aur VLA 9.1 mm, +1), Miley et al. 2612.21925 (HD 163296 ALMA Band 1 tclean+gpuvmem, +2), Yoshida et al. 2612.24344 (HD 169142 Band 6 continuum + 12CO J=2-1 moment-0, +2), Mullin et al. 2612.23150 (HD 97048 JWST/NIRCam F200W/F444W ADI+RDI, +4). Excluded 6 (transit-search history, DQ Tau modeling, Mira, SPIRou instrument, Kepler-12b clouds, SMM3 jet). Also fixed the PDS 99 = V721 CrA duplicate. Atlas 993 systems / 4907 records / 888 papers, 0 errors / 0 warnings.",
  "surveys": {
   "DSHARP": {
    "entries": "done",
