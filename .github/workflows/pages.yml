@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 env:
-  RELEASE_REF: release-2026-12-16.3
+  RELEASE_REF: release-2026-12-21
 
 permissions:
   contents: read
