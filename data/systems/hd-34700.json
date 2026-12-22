@@ -657,10 +657,10 @@
     "bibcode": "2026arXiv261203891H"
    },
    "last_updated": "2026-12-22",
-    "plx_mas": 2.8532
+   "plx_mas": 2.8532
   },
-
-  {"image_id": "hd-34700_p-h2co-303-202-mom0",
+  {
+   "image_id": "hd-34700_p-h2co-303-202-mom0",
    "type": "disk_mm",
    "facility": "ALMA",
    "instrument": "Band 6",
@@ -866,5 +866,18 @@
    "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 34700. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
    "survey": "MUSE-Li"
   }
- ]
+ ],
+ "notes": null,
+ "plx_mas": 2.8532,
+ "mags": {
+  "U": 9.75,
+  "B": 9.778,
+  "V": 9.659,
+  "G": 9.038646,
+  "R": 9.205,
+  "I": 8.47,
+  "J": 8.041,
+  "H": 7.706,
+  "K": 7.482
+ }
 }
