@@ -1250,7 +1250,7 @@
    "survey": "Gaia DR4",
    "file": "images/hd-100546/hd-100546_gaia_dr4.png",
    "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
-   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId5233604915060520576.png",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
    "note": "Gaia DR4 source_id 5233604915060520576 (match 0.74\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
     "first_author": "Harrison, D. L.",
@@ -1262,7 +1262,7 @@
    },
    "epoch": "2014-2020"
   },
-   {
+  {
    "image_id": "hd-100546_muse-ha-li26",
    "file": "images/hd-100546/hd-100546_muse-ha-li26.png",
    "type": "disk_scattered",

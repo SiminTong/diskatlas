@@ -279,7 +279,7 @@
    "survey": "Gaia DR4",
    "file": "images/2mass-j16064794-1841437/2mass-j16064794-1841437_gaia_dr4.png",
    "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
-   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId6248832413846579840.png",
+   "hires_url": "https://www.cosmos.esa.int/web/gaia/dr4-quick-look-images-and-supplementary-data-for-373-diffuse-light-candidates/",
    "note": "Gaia DR4 source_id 6248832413846579840 (match 0.41\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
     "first_author": "Harrison, D. L.",
