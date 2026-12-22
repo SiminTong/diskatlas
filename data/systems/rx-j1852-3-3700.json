@@ -186,18 +186,41 @@
    "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId6731011315385156224.png",
    "note": "Gaia DR4 source_id 6731011315385156224 (match 0.65\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
-    "first_author": "Gaia Collaboration",
-    "year": 2016,
-    "title": "The Gaia mission",
-    "journal": "A&A 595, A1",
-    "arxiv": "1609.04153",
-    "bibcode": "2016A&A...595A...1G"
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
    },
    "epoch": "2014-2020"
+  },
+   {
+   "image_id": "rx-j1852-3-3700_muse-ha-li26",
+   "file": "images/rx-j1852-3-3700/rx-j1852-3-3700_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2022-08-27",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: RXJ1852.3-3700. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
   }
  ],
  "notes": null,
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-16",
  "plx_mas": 6.7986,
  "mags": {
   "B": 12.7,

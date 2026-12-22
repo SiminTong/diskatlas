@@ -1521,12 +1521,117 @@ position: 76 matches within 1.5" (offsets scale with parallax = proper motion be
 SIMBAD position and the Gaia epoch); the next-nearest pairs are >14" (different stars: eps Cha 7
 vs HD 104237, Orion neighbours of 183-405/321-602) and were not used. One record per system,
 `<id>_gaia_dr4`: type disk_scattered, facility Gaia / instrument DR4 (instr_key "Gaia", AAS key
-"Gaia" added to facility_map), 0.64 um G band, epoch 2014-2020 (DR4 data span), survey "Gaia DR4",
-cited to the Gaia mission paper (Gaia Collaboration 2016, arXiv 1609.04153) with an archive-product
-credit; `hires_url` points to the uncropped PNG in the source repo. Crops = the matplotlib axes
+"Gaia" added to facility_map), 0.64 um G band. Crops = the matplotlib axes
 panel (labels + colourbar trimmed), resampled to 480x480 because the original axes are stretched
 (~360 vs ~335 px/arcsec); field +-1.1", dashed circles at 0.5"/1.0". S CrA's Gaia source is the
 secondary (S CrA B), noted on the record. All 76 crops viewed on contact sheets; morphologies match
 known targets (HD 34700 / RX J1604 rings, HD 32297 / HD 111520 edge-on). Script:
 `backend-data/gaia_dr4_ingest.py` (re-runnable; merge_staging updates in place).
 Atlas: 988 systems / 4877 image records, 0 errors / 0 warnings.
+## 2026-12-15 — Weekly digest (2026-12-04 → 12-15: 13 hits, 3 ingested / 10 excluded)
+
+`fresh_papers.py --days 11` over 456 astro-ph.EP/SR submissions. **2612.17295** (Stadler et al.,
+HD 34700A methanol and formaldehyde line detections): Fig. 2 moment-0 and moment-8 maps of three
+p-H2CO transitions and CH3OH 4(2)-3(1) ingested (+8 records). Excluded 10 papers (grain-dynamics
+models, GRAVITY exoplanet spectra, VLTI visibility/modelling studies, a comment, X-ray and MIRI
+spectroscopy, PDS 70 dynamics). Completed: 2612.07962 (Courtoux et al., HD 181327 JWST/MIRI F1140C rolls 1 and 2, +2) and 2612.08397
+(Viaux et al., WaOph 6 ALMA Band 6 2021 and 2025 CLEAN images, +2; the 2017 panel is a duplicate).
+Atlas: 988 systems / 4813 image records / 879 papers.
+
+**Correction (2026-12-15, later):** arXiv:2610.37792 (Jiang et al., AB Aur 0.88 mm CPD search) — the paper
+was ingested on 2026-12-04 (continuum record `ab-aur_alma088-jiang26`), not missed; but its Fig. 2
+12CO J=3-2 moment-0 and moment-1 maps (30 mas, 2023 dataset) had been skipped as "line already covered".
+They are a distinct, much higher-resolution dataset from the 2017 12CO record, so both were added:
+`ab-aur_alma12co32-mom0-jiang26` and `ab-aur_alma12co32-mom1-jiang26` (+2 records).
+The rest of Fig. 1 was then completed too: the Briggs r=0.5, 1.0 and 2.0 continuum panels
+(`ab-aur_alma088-r05/r10/r20-jiang26`, +3), so all four Fig. 1 panels plus both Fig. 2 panels are held.
+Atlas: 988 systems / 4818 image records / 879 papers.
+
+## 2026-12-15 — Digest gap: arXiv:2611.13257 (FLIP) was invisible to the matcher — fixed
+
+**Why it was missed.** `fresh_papers.py` requires either a target-name hit or a keyword hit.
+2611.13257 ("Imaging exoplanets below the telescope stability limit", Ferrer-Chavez et al., Nature
+659, 58; submitted 2026-11-09) failed **both** gates:
+1. **Name gate** — the abstract says "51 Eridani b", but the system's name is "51 Eri" and the
+   word-boundary regex (`(?![A-Za-z0-9])`) deliberately refuses to match "51 Eri" inside "51 Eridani".
+   "51 Eridani" was not in `alt_names`.
+2. **Keyword gate** — POS (imaging phrase) and FAC (JWST/NIRCam) fired, but CTX required a
+   disk/circumstellar word ("circumstellar", "protoplanetary", "debris disk", …). The abstract reports
+   a *companion* detection and never mentions a disk, so CTX was false and the paper was dropped.
+
+**Fixes applied**
+- `data/systems/51-eri.json`: added aliases "51 Eridani" and "51 Eridani A".
+- `backend-data/fresh_papers.py`: CTX extended with `exoplanet*|protoplanet*|exo-Earth|imaged companion|
+  planet companion|companion candidate(s)`, so companion-imaging papers qualify alongside disk papers.
+- Verified the matchers now fire on the paper's own text (target hit `51-eri`, POS+FAC+CTX true).
+
+**Ingested:** FLIP 51 Eri b **F430M** panel — the first 4.3 µm detection (SNR 6.3; KLIP gives no
+detection) — and the **F410M** FLIP panel (SNR 14.2 vs 6.7 for KLIP), +2 records. The HIP 65426
+F444W panel (same band/dataset already held from Carter 2023) and the TYC 5899 injected-planet panel
+were excluded.
+
+**Regression sweep:** re-running the widened matcher over 53 days (2,652 submissions) surfaced 16
+previously invisible hits beyond this paper; 9 are clear exclusions, 4 are under triage.
+Atlas: 988 systems / 4820 image records / 880 papers.
+
+**Regression sweep results (widened matcher).** Beyond 2611.13257, the 53-day re-run surfaced 15 more
+hits. Ingested **2611.07034** (Bruinsma et al., ERS HIP 65426: spaceKLIP v2.2.1 re-reduction, one panel
+per filter F250M/F300M/F356W/F410M/F444W/F1140C/F1550C, +7) and **2611.14632** (Leemker et al., PDS 70:
+3.1 mm continuum + N2H⁺ and C¹⁷O moment-0 and moment-1 maps, +5). Excluded 2201.05897 (Altair Fizeau:
+only an *injected* Δm=9.4 fake companion, no real detection), 2612.04001 (radiative-transfer
+simulations) and the remaining survey/model/spectroscopy papers. Atlas: 988 systems / 4832 image
+records / 882 papers.
+
+## 2026-12-15 — Target-side literature audit + triaged-pass backlog check
+
+Ran `backend-data/system_audit.py` over all 988 systems (fresh ADS queries
+where the cache was missing) and cross-checked the July `triaged-pass` backlog
+(933 papers marked triaged-pass but never ingested). 1,192 undispositioned
+candidate papers remain (402 fresh-audit, 790 backlog), spread over 215 systems
+with fresh-audit gaps. Highest-citation gaps include IM Lup/My Lup (Ansdell+2016
+ALMA Lupus survey, 641 cites), beta Pic (GPI first light 553), HD 163296
+(Flaherty+2015/2017, Rosenfeld+2013, MAPS IV), TW Hya, HD 142527, LkCa 15, PDS 70,
+2M1207 (Chauvin+2005), GG Tau, GQ Lup.
+
+Started closing the confirmed gaps: added LkCa 15 SPHERE/ZIMPOL optical PDI
+(Thalmann+2015, arXiv:1507.03587, Fig. 1), HD 32297 Palomar WCS/FQPM Ks image
+(Mawet+2009, 2009ApJ...702L..47M, Fig. 1), and beta Pic b's discovery L' image
+(Lagrange+2009, arXiv:0811.3583, Fig. 1). Two other confirmed misses could not be
+sourced (publisher blocks): Mouillet+2001 A&A 372 L61 (HD 141569) and
+Fukagawa+2010 PASJ 62 347. validate 0/0.
+
+## 2026-12-16 — 2612.00183 (Li et al. MUSE H-alpha census) completed: Fig. 2 + Fig. A3
+
+The paper had only the HD 34282 CC1 panel (Fig. 3a). Added the rest of the published sky-image panels:
+- **Fig. 2** — Hα SNR maps of the recovered companions: PDS 70 b (SNR 12.0) + c (6.4), GQ Lup b (26.5) and
+  CS Cha B (6.8) (+3 records).
+- **Fig. A3** — the 60-target MUSE Hα starlight-subtracted gallery, one record per target (+60). Six
+  systems were new: BM Cha, V1000 Tau, DZ Cha, CW Cha, V1321 Tau and PDS 99 (= V* V721 CrA); Elias 2-20
+  and Elias 2-24 were matched to `elias-20` / `elias-24` by alias. Epochs are the per-target MUSE dates
+  from the paper's observing log.
+Also switched the SIMBAD endpoint used by the fetch tooling (`gen_fetch_script.py`, `fetch_sources.sh`,
+`backend-data/README.md`) to the Harvard mirror `simbad.cfa.harvard.edu` after the CDS host went down.
+Atlas: 994 systems / 4898 image records / 884 papers.
+
+## 2026-12-21 — Weekly digest (2026-12-15 → 12-21: 10 hits, 4 ingested / 6 excluded; +9 records)
+
+`fresh_papers.py --days 7` over 277 astro-ph.EP/SR submissions.
+
+**Ingested**
+- **2612.26862** Viscardi et al. — first VLA Ka-band (9.1 mm) continuum image of GM Aur at 70 mas (B40 ring,
+  compact stellar source, SW asymmetry; +1). ALMA Band 6/4 panels are re-images of data already held.
+- **2612.21925** Miley et al. — first ALMA Band 1 (6.6 mm) images of HD 163296: tclean and gpuvmem
+  reconstructions (+2). New 6.6 mm coverage for hd-163296.
+- **2612.24344** Yoshida et al. — HD 169142 Band 6 1.3 mm continuum and 12CO J=2−1 moment-0 (+2); the
+  filtered CO map (Fig. 7) and posterior plots excluded.
+- **2612.23150** Mullin et al. — JWST/NIRCam F200W and F444W coronagraphic images in ADI and RDI (+4).
+  The kink-predicted planet is NOT detected; CC1 is an unconfirmed 5.3σ F200W ADI candidate with no F444W
+  detection; the disk scattered-light rings are resolved.
+
+**Excluded** — 1803.06896 (history of transit searches), 2612.26291 (DQ Tau inner-disk modelling), 2612.19453
+(Mira variable), 1803.08745 (SPIRou instrument), 2612.25445 (Kepler-12b cloud modelling), 2612.24775 (JWST
+NIRSpec jet/outflow maps of SMM3).
+
+**Fix:** the 2026-12-16 ingest had created `pds-99`, duplicating the existing `v721-cra` (same star, sep 0.0″);
+the MUSE Hα record was moved to `v721-cra`, "PDS 99" added as alias, and the duplicate system removed.
+Atlas: 993 systems / 4907 image records / 888 papers.

@@ -780,10 +780,33 @@
     "bibcode": "2018A&A...611A..74R"
    },
    "epoch": "2016-10-24"
+  },
+  {
+   "image_id": "mwc-758_muse-ha-li26",
+   "file": "images/mwc-758/mwc-758_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2020-12-24",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: MWC 758. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-16",
  "plx_mas": 6.4157,
  "mags": {
   "B": 8.57,

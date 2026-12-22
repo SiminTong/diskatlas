@@ -4,7 +4,9 @@
  "alt_names": [
   "HD 29391",
   "HIP 21547",
-  "HR 1474"
+  "HR 1474",
+  "51 Eridani",
+  "51 Eridani A"
  ],
  "simbad": "51 Eri",
  "ra_deg": 69.40055253787,
@@ -382,10 +384,54 @@
     "bibcode": "2026arXiv261125120B"
    },
    "note": "GRAVITY+ monitoring detection (strong) of 51 Eri b on 2025-10-03: chi2(no planet) - chi2(planet) likelihood map over the GRAVITY science-fibre field (~60 mas in dRA/dec), combining an incoherent polynomial stellar-leakage term with a coherent T-dwarf-spectrum point source. One of the five GRAVITY/GRAVITY+ epochs of Fig. 1b-f (panel a is the SPHERE K1 image, recorded separately)."
+  },
+  {
+   "type": "planet",
+   "facility": "JWST",
+   "content": "continuum",
+   "paper": {
+    "first_author": "Ferrer-Chavez",
+    "year": 2026,
+    "title": "Imaging exoplanets below the telescope stability limit",
+    "journal": "Nature 659, 58",
+    "arxiv": "2611.13257",
+    "bibcode": "2026Natur.659...58F"
+   },
+   "epoch": "2022-2024",
+   "technique": "FLIP physics-based starlight subtraction (differentiable instrument model)",
+   "image_id": "51-eri_jwst2026-f430m-flip",
+   "file": "images/51-eri/51-eri_jwst2026-f430m-flip.png",
+   "instrument": "NIRCam F430M",
+   "wavelength_um": 4.3,
+   "wavelength_label": "F430M 4.3 um (bar coronagraph, NARROW); FLIP detection of b at SNR 6.3",
+   "credit": "Ferrer-Chavez et al. 2026, Fig. 2 (FLIP F430M panel, crop)",
+   "note": "First detection of 51 Eri b at 4.3 um: FLIP starlight subtraction of the JWST/NIRCam F430M bar-coronagraph data yields SNR 6.3, where the standard KLIP reduction gives no detection. The FLIP method fits a physics-based, differentiable instrument model (autodiff over millions of parameters) instead of relying on reference-star images. Underlying data are the published 51 Eri NIRCam dataset (same as the 4.1 um record; epoch follows the archival dataset, no new observing dates in the paper)."
+  },
+  {
+   "type": "planet",
+   "facility": "JWST",
+   "content": "continuum",
+   "paper": {
+    "first_author": "Ferrer-Chavez",
+    "year": 2026,
+    "title": "Imaging exoplanets below the telescope stability limit",
+    "journal": "Nature 659, 58",
+    "arxiv": "2611.13257",
+    "bibcode": "2026Natur.659...58F"
+   },
+   "epoch": "2022-2024",
+   "technique": "FLIP physics-based starlight subtraction (differentiable instrument model)",
+   "image_id": "51-eri_jwst2026-f410m-flip",
+   "file": "images/51-eri/51-eri_jwst2026-f410m-flip.png",
+   "instrument": "NIRCam F410M",
+   "wavelength_um": 4.1,
+   "wavelength_label": "F410M 4.1 um (bar coronagraph, NARROW); FLIP detection of b at SNR 14.2",
+   "credit": "Ferrer-Chavez et al. 2026, Fig. 2 (FLIP F410M panel, crop)",
+   "note": "FLIP re-reduction of the JWST/NIRCam F410M bar-coronagraph data of 51 Eri: b detected at SNR 14.2, versus SNR 6.7 for the standard KLIP reduction of the same data. A distinct reduction (not a new observation) of the band already held as 51-eri_jwst2025 (Balmer et al. 2025); kept because the paper publishes it as the demonstration detection."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-15",
  "plx_mas": 33.439,
  "mags": {
   "B": 5.486,

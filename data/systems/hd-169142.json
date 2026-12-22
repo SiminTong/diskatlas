@@ -819,10 +819,77 @@
    },
    "epoch": "2014-04-15",
    "note": "Right panel of Fig. 1: 2014-04-15 MagAO/Clio2 3.9 um PSF-subtracted image. Shallow non-detection of the candidate L' feature (dark core is saturation/non-linearity)."
+  },
+  {
+   "image_id": "hd-169142_muse-ha-li26",
+   "file": "images/hd-169142/hd-169142_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2019-04-28",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 169142. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
+  },
+  {
+   "image_id": "hd-169142_yoshida26-b6",
+   "file": "images/hd-169142/hd-169142_yoshida26-b6.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1300,
+   "wavelength_label": "1.3 mm continuum (Band 6; bright inner ring and outer ring)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2015-2017",
+   "credit": "Yoshida et al. 2026, Fig. 1 (top) (crop)",
+   "paper": {
+    "first_author": "Yoshida",
+    "year": 2026,
+    "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+    "journal": "arXiv e-prints",
+    "arxiv": "2612.24344",
+    "bibcode": "2026arXiv261224344Y"
+   },
+   "note": "Combined archival ALMA Band 6 (1.3 mm) continuum image of HD 169142 from projects 2013.1.00592.S, 2015.1.00490.S, 2015.1.01301.S and 2016.1.00344.S; top panel labelled 'Band 6'. Resolves the bright inner ring and fainter outer ring(s); white ellipse at bottom left is the synthesized beam. Axes are sky offsets in arcsec; the colourbar sits outside the image panel and was trimmed (panel-only crop)."
+  },
+  {
+   "image_id": "hd-169142_yoshida26-co21-mom0",
+   "file": "images/hd-169142/hd-169142_yoshida26-co21-mom0.png",
+   "type": "disk_mm",
+   "facility": "ALMA",
+   "instrument": "Band 6",
+   "wavelength_um": 1300,
+   "wavelength_label": "12CO(2-1) integrated intensity (moment 0; 230.538 GHz)",
+   "technique": "interferometry",
+   "content": "line",
+   "epoch": "2015-2017",
+   "credit": "Yoshida et al. 2026, Fig. 1 (bottom) (crop)",
+   "paper": {
+    "first_author": "Yoshida",
+    "year": 2026,
+    "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+    "journal": "arXiv e-prints",
+    "arxiv": "2612.24344",
+    "bibcode": "2026arXiv261224344Y"
+   },
+   "note": "ALMA 12CO J=2-1 integrated intensity (moment-0) map of HD 169142 from the combined archival Band 6 data (0.15 arcsec circular beam, bottom-left dot); bottom panel labelled 'CO J = 2-1'. Shows smooth extended disc emission without the sharp dust rings of the continuum panel. Note the line is 12CO(2-1) at 230.538 GHz (not J=3-2). The paper's pressure-broadened line-wing detection comes from azimuthally stacked spectra of this cube, not from the moment-0 map. Axes are sky offsets in arcsec; the colourbar sits outside the image panel and was trimmed (panel-only crop)."
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-21",
  "plx_mas": 8.7053,
  "mags": {
   "B": 8.42,

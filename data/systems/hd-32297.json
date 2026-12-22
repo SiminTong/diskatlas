@@ -827,18 +827,40 @@
    "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId3289902690554574464.png",
    "note": "Gaia DR4 source_id 3289902690554574464 (match 0.44\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
-    "first_author": "Gaia Collaboration",
-    "year": 2016,
-    "title": "The Gaia mission",
-    "journal": "A&A 595, A1",
-    "arxiv": "1609.04153",
-    "bibcode": "2016A&A...595A...1G"
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
    },
    "epoch": "2014-2020"
+  },
+  {
+   "image_id": "hd-32297_palomar-wcs2009",
+   "type": "disk_scattered",
+   "facility": "Palomar 5-m Hale Telescope",
+   "instrument": "WCS/FQPM coronagraph (1.6 m subaperture)",
+   "wavelength_um": 2.16,
+   "wavelength_label": "Ks 2.16 um scattered light (phase-mask coronagraph; first Ks image of the disk)",
+   "technique": "coronagraphy",
+   "survey": null,
+   "credit": "Mawet et al. 2009, Fig. 1 (crop)",
+   "paper": {
+    "first_author": "Mawet",
+    "year": 2009,
+    "title": "Imaging the Debris Disk of HD 32297 with a Phase-Mask Coronagraph at High Strehl Ratio",
+    "journal": "ApJ 702, L47",
+    "arxiv": null,
+    "bibcode": "2009ApJ...702L..47M"
+   },
+   "file": "images/hd-32297/hd-32297_palomar-wcs2009.png",
+   "epoch": "2008-11-07",
+   "content": "continuum"
   }
  ],
  "notes": null,
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-15",
  "plx_mas": 7.7081,
  "mags": {
   "B": 8.32,

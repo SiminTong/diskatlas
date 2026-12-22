@@ -56,7 +56,7 @@ run `fetch_sources.sh` on a networked host instead; everything else is identical
 `gen_fetch_script.py` also writes `simbad_script.txt`. On the host:
 
 ```bash
-curl -s "https://simbad.cds.unistra.fr/simbad/sim-script" \
+curl -s "https://simbad.cfa.harvard.edu/simbad/sim-script" \
      --data-urlencode "script@simbad_script.txt" > ../data/simbad_raw.txt
 python3 parse_simbad.py        # → merges into data/coords_cache.json
 ```

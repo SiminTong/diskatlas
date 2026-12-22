@@ -21392,13 +21392,12 @@
   ]
  },
  "0811.3583": {
-  "date": "2026-07-12",
+  "date": "2026-12-15",
   "title": "A probable giant planet imaged in the beta Pictoris disk. VLT/NaCo deep L'-band imaging",
-  "status": "triaged-pass",
-  "reason": "ladder triage passed title+abstract+conclusion; figure-harvest queued/in progress",
+  "status": "ingested",
+  "reason": "ingested Fig. 1 L' discovery image",
   "targets": [
-   "beta Pictoris",
-   "beta Pictoris b"
+   "beta Pic"
   ]
  },
  "0808.0619": {
@@ -61092,7 +61091,7 @@
   "status": "ingested",
   "date": "2026-12-04",
   "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
-  "reason": "Jiang et al. 2026 ALMA Band 7 0.88 mm continuum, 30 mas CPD search (+1, ab-aur); 3-sigma 60 uJy upper limit at the proposed protoplanet locations."
+  "reason": "Jiang et al. 2026 ALMA Band 7 0.88 mm CPD search: all four Fig. 1 continuum panels (Briggs r=0.5, 1.0, 2.0 plus the annotated r=1.0 with HST/WFC3 H-alpha contours and proposed companion locations) and the Fig. 2 12CO J=3-2 moment-0 and moment-1 maps (+6 records for ab-aur). 3-sigma 60 uJy upper limit at the proposed protoplanet locations. Channel maps and the flux-vs-host-mass scatter plot excluded."
  },
  "2611.34613": {
   "status": "ingested",
@@ -61128,7 +61127,7 @@
   "status": "ingested",
   "date": "2026-12-04",
   "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
-  "reason": "Li et al. 2026 MUSE H-alpha census: the new HD 34282 candidate CC1 (SNR 5.3 at 227 mas) ingested (+1); the 60-panel survey gallery and limit curves excluded."
+  "reason": "Li et al. 2026 VLT/MUSE H-alpha 60-disk census. Ingested: Fig. 2 SNR maps of the recovered companions (PDS 70 b/c, GQ Lup b, CS Cha B; +3 records), the Fig. A3 60-target starlight-subtracted H-alpha gallery (+60 records; 6 new systems: bm-cha, v1000-tau, dz-cha, cw-cha, v1321-tau, pds-99; aliases Elias 2-20/Elias 2-24 added), and the earlier Fig. 3a HD 34282 CC1 candidate SNR map (+1). 64 records total for this paper. Detector-limit curves, occurrence-rate plots, histograms and tables excluded."
  },
  "2406.00107": {
   "status": "ingested",
@@ -61177,5 +61176,268 @@
   "date": "2026-12-04",
   "title": "Rapid Protoplanetary Disk Evolution and Debris Disk Formation in Taurus-Auriga",
   "reason": "Lovell et al. 2026 SMA 1.3 mm survey: the dedicated detection panels ingested (+3: IRAS 04278+2253, 2MASS J04355949+2238291, HD 31305 B; new systems for the first two and hd-31305). The ~50 class III non-detection panels were excluded (stars without circumstellar dust); two further detections without dedicated panels (J04333278+1800436, IRAS 04429+1550) are noted for follow-up."
+ },
+ "2612.17879": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Stardust: small dust grain dynamics in debris discs",
+  "reason": "1-D dynamical and radiative-transfer model of grain dynamics (Poynting-Robertson vs collisions) - model predictions, no observations."
+ },
+ "2612.15195": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Sub-Solar 12CO/13CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI",
+  "reason": "GRAVITY K-band spectroscopy of the exoplanet atmosphere - spectroscopy, no sky-image panels."
+ },
+ "2612.16662": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The evolving inner discs of two FUor objects with optical interferometry",
+  "reason": "VLTI/AMBER and GRAVITY visibilities and SED modelling of V883 Ori and V646 Pup; the only image is an ALMA Band 6 image reproduced from Cieza et al. 2016 (already in the atlas) plus model images."
+ },
+ "2612.13800": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Comment on \"No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk\"",
+  "reason": "Comments/replies on the IM Lup spiral pattern-speed analysis - no new observations or sky images."
+ },
+ "2612.13420": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution",
+  "reason": "VLTI/MATISSE visibilities, SEDs and RADMC-3D synthetic model images - no observed sky-image panels."
+ },
+ "2612.13102": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "PDS70: A Scaled Version of the Early Solar System",
+  "reason": "Dynamical/architectural comparison of the PDS 70 system with the early solar system - no new observations."
+ },
+ "2612.12413": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+  "reason": "Near-IR interferometric survey of 13 Herbig stars: visibility/closure-phase fits, parameter tables and synthetic PMOIRED model images - no reconstructed sky images."
+ },
+ "2612.07190": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Ionization Signature of Circumstellar Material around the Class I Protostar Elias 29 Probed by XRISM/Resolve Fe K-alpha Spectroscopy",
+  "reason": "XRISM X-ray spectroscopy of Elias 29 - spectra only, no sky-image panels."
+ },
+ "2609.25784": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Molecular mapping of an exoplanet with JWST: Detection of NH3 and HCN in the temperate super-Jupiter Epsilon Indi Ab",
+  "reason": "JWST/MIRI MRS spectroscopy of Epsilon Indi Ab - spectra/atmospheric retrieval, no imaging panels."
+ },
+ "2612.16995": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The inner gaseous disc of the massive young stellar object M8E IR: spatially resolved Br-gamma, Na I, and CO emission with VLTI",
+  "reason": "VLTI/PIONIER and GRAVITY visibilities, spectra and geometric/LTE models of M8E IR - no reconstructed sky-image panels."
+ },
+ "2612.17295": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+  "reason": "Stadler et al. 2026 ALMA Band 6 COM survey: Fig. 2 moment-0 and moment-8 maps of p-H2CO (three transitions) and CH3OH 4(2)-3(1) ingested (+8 records, hd-34700); spectra, rotational diagrams, channel maps and flux-mask panels excluded."
+ },
+ "2612.07962": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+  "reason": "Courtoux et al. 2026 JWST/MIRI F1140C coronagraphy of the HD 181327 debris disk: roll 1 and roll 2 images ingested (+2, hd-181327); the inner-belt discovery. Models, azimuthal profiles, contrast curves and source tables excluded."
+ },
+ "2612.08397": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Evidence against local gravitational instability in the massive protoplanetary disk of WaOph 6",
+  "reason": "Viaux et al. 2026 ALMA Band 6 continuum of WaOph 6: the 2021 and 2025 CLEAN images ingested (+2, waoph-6; new epochs showing the spiral rotated ~4.3 deg since 2017). The 2017 panel is a duplicate of existing records; residual-after-model, PV and channel maps excluded."
+ },
+ "2611.13257": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Imaging exoplanets below the telescope stability limit",
+  "reason": "Ferrer-Chavez et al. 2026 (Nature 659, 58) FLIP starlight-subtraction method: the 51 Eri b F430M panel is the first 4.3 um detection (SNR 6.3 vs no KLIP detection) and the F410M FLIP panel (SNR 14.2 vs 6.7 KLIP) is a distinct reduction - +2 records for 51-eri. HIP 65426 (F444W) and TYC 5899 (injected) panels excluded: same band/dataset already held, and a synthetic injection respectively. This paper was missed by the digest because (a) \"51 Eridani\" was not an alias of \"51 Eri\" and (b) the keyword gate required a disk/circumstellar context word that the abstract never uses; both fixed in fresh_papers.py / 51-eri alt_names."
+ },
+ "2612.01485": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Asteroseismology and spectropolarimetry of 61 Virginis",
+  "reason": "Asteroseismology and spectropolarimetry of the host star - stellar parameters, no sky-image panel of a disk/companion."
+ },
+ "2210.01155": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "A Pilot Survey of an M Dwarf Flare Star with Swift's UVOT",
+  "reason": "Swift UV flare monitoring of AU Mic - light curves, no disk images."
+ },
+ "2612.02752": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds",
+  "reason": "Astrometric/photometric search for cold giant planets - no sky-image panels."
+ },
+ "2612.02596": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Minimum radio signal in circumplanetary discs from the molecular plasma ...",
+  "reason": "Model of radio emission from circumplanetary discs - model predictions, no observations."
+ },
+ "2611.41912": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability ...",
+  "reason": "Spectroscopic/limb-asymmetry analysis - spectra, no sky images."
+ },
+ "2611.21468": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The JWST Sub-Jupiters Survey: Observed Sensitivities to the Wide-Separation ...",
+  "reason": "Survey sensitivity/contrast performance paper - no sky-image panels."
+ },
+ "2611.18912": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "The JWST Sub-Jupiters Survey: The impact of a large JWST/NIRCam PSF library ...",
+  "reason": "PSF-library/method performance study - no sky-image panels."
+ },
+ "2611.09198": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "New optimisations for exact, scalable 2D Gaussian process inference, with ...",
+  "reason": "Gaussian-process inference methodology - no observations."
+ },
+ "2610.14801": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Mid-IR water-vapour seeing: implications for ELT/METIS high-contrast imaging",
+  "reason": "Atmospheric seeing study for future ELT/METIS - no observations."
+ },
+ "2611.07034": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems (HIP 65426)",
+  "reason": "Bruinsma et al. 2026: spaceKLIP v2.2.1 uniform re-reduction of the ERS HIP 65426 b data, one panel per filter (F250M, F300M, F356W, F410M, F444W, F1140C, F1550C; +7 records for hip-65426). Same ERS 1386 observations as the Carter 2023 records, kept as a distinct published reduction. Companion-fit, SED, CMD, astrometry and table figures excluded."
+ },
+ "2611.14632": {
+  "status": "ingested",
+  "date": "2026-12-15",
+  "title": "Observational constraints on CO sequestration and disk mass (PDS 70)",
+  "reason": "Leemker et al. 2026 ALMA: 3.1 mm continuum, N2H+ J=1-0 moment-0 and C17O J=3-2 moment-0 (Fig. 1), plus the N2H+ and C17O moment-1 maps (Fig. A.3) - +5 records for pds-70 (epoch 2023). Polar deprojections, channel maps, radial profiles, spectra and posterior plots excluded."
+ },
+ "2201.05897": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "High-contrast Imaging with Fizeau Interferometry: the Case of Altair",
+  "reason": "Spalding et al. 2022: the only sky-image panel is an ADI residual of Altair containing an INJECTED fake companion (delta-m = 9.4) to demonstrate S/N; no real companion is detected. Treated like the TYC 5899 injection panel - synthetic source, not a published detection/non-detection image. All other figures are contrast/sensitivity plots or method schematics."
+ },
+ "2612.04001": {
+  "status": "excluded",
+  "date": "2026-12-15",
+  "title": "Potential detection of embedded planets with circumplanetary disks ...",
+  "reason": "Hildebrandt et al. 2026: purely radiative-transfer simulations and synthetic ERIS/METIS observations/model flux and temperature maps; no real target observations or published sky-image panels."
+ },
+ "1507.03587": {
+  "date": "2026-12-15",
+  "title": "Optical Imaging Polarimetry of the LkCa 15 Protoplanetary Disk with SPHERE ZIMPOL",
+  "status": "ingested",
+  "reason": "ingested Fig. 1 ZIMPOL PDI",
+  "targets": [
+   "lkca-15"
+  ]
+ },
+ "2009ApJ...702L..47M": {
+  "date": "2026-12-15",
+  "title": "Imaging the Debris Disk of HD 32297 with a Phase-Mask Coronagraph at High Strehl Ratio",
+  "status": "ingested",
+  "reason": "ingested Fig. 1 Ks image",
+  "targets": [
+   "HD 32297"
+  ]
+ },
+ "2001A&A...372L..61M": {
+  "date": "2026-12-15",
+  "title": "Asymmetries in the HD 141569 circumstellar disk",
+  "status": "excluded",
+  "reason": "no accessible copy: SciX marks A&A PUB_OPENACCESS but aanda.org is DataDome-blocked (403); no arXiv; no ADS scan; skipped by maintainer",
+  "targets": [
+   "HD 141569"
+  ]
+ },
+ "2010PASJ...62..347F": {
+  "date": "2026-12-15",
+  "title": "Subaru Near-Infrared Imaging of Herbig Ae Stars",
+  "status": "excluded",
+  "reason": "paywalled PASJ (OUP); no arXiv; no SciX free version; skipped by maintainer",
+  "targets": [
+   "HD 100546",
+   "AB Aur",
+   "HD 142527",
+   "HD 150193",
+   "HD 163296",
+   "HD 169142"
+  ]
+ },
+ "1803.06896": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "Prehistory of Transit Searches",
+  "reason": "Historical review of transit searches (solar-system transits, early exoplanet claims) - no sky-image panels of disks or companions."
+ },
+ "2612.26291": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "Taking deep breaths: modeling the variable inner disk of DQ Tau",
+  "reason": "Modeling of DQ Tau inner-disk variability (SED/photometry fits) - model predictions, no sky images."
+ },
+ "2612.19453": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "Unveiling the nature of the Mira variable IRAS 01257+6257 in the field of open cluster NGC 559",
+  "reason": "Multi-band photometry of a Mira variable - light curves, no disk/companion images."
+ },
+ "1803.08745": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "SPIRou: A NIR Spectropolarimeter/High-Precision Velocimeter for the CFHT",
+  "reason": "Instrument overview paper - no science sky-image panels."
+ },
+ "2612.25445": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling",
+  "reason": "Atmospheric GCM/cloud forward modeling of an exoplanet transmission spectrum - no sky images."
+ },
+ "2612.24775": {
+  "status": "excluded",
+  "date": "2026-12-21",
+  "title": "Disentangling hidden accretion and stratified ejection in the Class 0 protostar Serpens SMM3 with JWST/NIRSpec observations",
+  "reason": "JWST/NIRSpec IFU spectra and emission-line maps of the SMM3 Class 0 jet/outflow (H2, CO, Fe II, Pa-alpha, Br-gamma) plus NIRCam core images - jet/ejection study, no circumstellar disk panel."
+ },
+ "2612.26862": {
+  "status": "ingested",
+  "date": "2026-12-21",
+  "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur",
+  "reason": "Viscardi et al. 2026: first VLA Ka-band (9.1 mm) continuum image of GM Aur (Fig. 1 right; 70 mas beam, B40 ring + asymmetry; +1 record for gm-aur). The ALMA Band 6/Band 4 panels are re-images of datasets already held; radial profiles/model grids/opacity curves excluded."
+ },
+ "2612.21925": {
+  "status": "ingested",
+  "date": "2026-12-21",
+  "title": "Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc",
+  "reason": "Miley et al. 2026: first ALMA Band 1 (6.6 mm) continuum images of HD 163296 - tclean and gpuvmem reconstructions from Fig. 1 (+2 records for hd-163296). Radial profiles, uv-plane fits, spectral-index maps and model grids excluded."
+ },
+ "2612.24344": {
+  "status": "ingested",
+  "date": "2026-12-21",
+  "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+  "reason": "Yoshida et al. 2026: Fig. 1 ALMA Band 6 1.3 mm continuum and 12CO J=2-1 integrated-intensity (moment-0) images (+2 records for hd-169142); the filtered CO map (Fig. 7) and spectra/posterior plots excluded."
+ },
+ "2612.23150": {
+  "status": "ingested",
+  "date": "2026-12-21",
+  "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+  "reason": "Mullin et al. 2026: JWST/NIRCam F200W and F444W coronagraphic images (ADI and RDI reductions, Fig. 2; +4 records for hd-97048). The kink-predicted planet is NOT detected; candidate CC1 is a 5.3-sigma F200W ADI point source (unconfirmed, no F444W detection); disk scattered-light rings resolved. Contrast curves, brightness ratios, injection simulations and SNR maps excluded."
  }
 }

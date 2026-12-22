@@ -540,18 +540,127 @@
    "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId5201128124701636864.png",
    "note": "Gaia DR4 source_id 5201128124701636864 (match 0.41\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
-    "first_author": "Gaia Collaboration",
-    "year": 2016,
-    "title": "The Gaia mission",
-    "journal": "A&A 595, A1",
-    "arxiv": "1609.04153",
-    "bibcode": "2016A&A...595A...1G"
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
+   }
+  },
+{"image_id": "hd-97048_muse-ha-li26",
+   "file": "images/hd-97048/hd-97048_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2019-04-14",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
    },
-   "epoch": "2014-2020"
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: HD 97048. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
+  },
+  {
+   "image_id": "hd-97048_mullin26-f200w-adi",
+   "file": "images/hd-97048/hd-97048_mullin26-f200w-adi.png",
+   "type": "disk_scattered",
+   "facility": "JWST",
+   "instrument": "NIRCam F200W",
+   "wavelength_um": 2.0,
+   "wavelength_label": "F200W 2.0 um (classical ADI residuals)",
+   "technique": "coronagraphy + ADI",
+   "content": "continuum",
+   "epoch": "2025-05-13",
+   "credit": "Mullin et al. 2026, Fig. 2 (F200W ADI) (crop)",
+   "paper": {
+    "first_author": "Mullin",
+    "year": 2026,
+    "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.23150",
+    "bibcode": "2026arXiv261223150M"
+   },
+   "note": "JWST/NIRCam F200W (2.0 um) coronagraphic classical ADI residual image of HD 97048 (UT 2025-05-13, GTO Program 4543, MASK335R; two rolls separated by 10 deg). The kink-predicted planet (Pinte et al. 2019, adjusted for Keplerian rotation; black dashed region) is NOT detected. Instead the panel shows companion candidate CC1, a 5.3 sigma positive residual at ~0.40 arcsec separation and offset ~34 deg in PA from the predicted position, accompanied by characteristic negative side lobes; CC1 also appears as a clump in F200W RDI but has no F444W counterpart and remains an UNCONFIRMED candidate (possibly ADI systematic/inter-roll registration or disk scattered light). Not corrected for ADI throughput or coronagraphic transmission. Scale bar 185 AU; white star = stellar position. Shared colourbar lies outside the panel and was trimmed (panel-only crop)."
+  },
+  {
+   "image_id": "hd-97048_mullin26-f444w-adi",
+   "file": "images/hd-97048/hd-97048_mullin26-f444w-adi.png",
+   "type": "disk_scattered",
+   "facility": "JWST",
+   "instrument": "NIRCam F444W",
+   "wavelength_um": 4.44,
+   "wavelength_label": "F444W 4.44 um (classical ADI residuals)",
+   "technique": "coronagraphy + ADI",
+   "content": "continuum",
+   "epoch": "2025-05-13",
+   "credit": "Mullin et al. 2026, Fig. 2 (F444W ADI) (crop)",
+   "paper": {
+    "first_author": "Mullin",
+    "year": 2026,
+    "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.23150",
+    "bibcode": "2026arXiv261223150M"
+   },
+   "note": "JWST/NIRCam F444W (4.44 um) coronagraphic classical ADI residual image of HD 97048 (UT 2025-05-13, GTO Program 4543, MASK335R). The kink-predicted planet (black dashed region) is NOT detected, and companion candidate CC1 (seen only in F200W ADI/RDI) has no corresponding F444W detection. Extended residuals along the NE and SE directions are ADI reduction systematics (absent in RDI), not astrophysical structure. Scale bar 185 AU; white star = stellar position. Shared colourbar lies outside the panel and was trimmed (panel-only crop)."
+  },
+  {
+   "image_id": "hd-97048_mullin26-f200w-rdi",
+   "file": "images/hd-97048/hd-97048_mullin26-f200w-rdi.png",
+   "type": "disk_scattered",
+   "facility": "JWST",
+   "instrument": "NIRCam F200W",
+   "wavelength_um": 2.0,
+   "wavelength_label": "F200W 2.0 um (HPF-RDI + deconvolution; disk rings and CC1 clump)",
+   "technique": "coronagraphy + HPF-RDI (deconvolution)",
+   "content": "continuum",
+   "epoch": "2025-05-13",
+   "credit": "Mullin et al. 2026, Fig. 2 (F200W RDI) (crop)",
+   "paper": {
+    "first_author": "Mullin",
+    "year": 2026,
+    "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.23150",
+    "bibcode": "2026arXiv261223150M"
+   },
+   "note": "JWST/NIRCam F200W (2.0 um) HPF-RDI reduction (Winnie, 75 deconvolution iterations) of HD 97048 (UT 2025-05-13, GTO Program 4543), corrected for coronagraphic transmission. Detects the disk scattered light and resolves the disk rings (Rings 2, 3, 4); shows a clump at CC1's position matching the F200W ADI candidate, but CC1 remains an UNCONFIRMED companion candidate (no F444W counterpart; possibly disk scattered light or ADI systematic). The kink-predicted planet location (black dashed region) is NOT detected. Scale bar 185 AU; white star = stellar position. Shared colourbar lies outside the panel and was trimmed (panel-only crop)."
+  },
+  {
+   "image_id": "hd-97048_mullin26-f444w-rdi",
+   "file": "images/hd-97048/hd-97048_mullin26-f444w-rdi.png",
+   "type": "disk_scattered",
+   "facility": "JWST",
+   "instrument": "NIRCam F444W",
+   "wavelength_um": 4.44,
+   "wavelength_label": "F444W 4.44 um (HPF-RDI + deconvolution)",
+   "technique": "coronagraphy + HPF-RDI (deconvolution)",
+   "content": "continuum",
+   "epoch": "2025-05-13",
+   "credit": "Mullin et al. 2026, Fig. 2 (F444W RDI) (crop)",
+   "paper": {
+    "first_author": "Mullin",
+    "year": 2026,
+    "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.23150",
+    "bibcode": "2026arXiv261223150M"
+   },
+   "note": "JWST/NIRCam F444W (4.44 um) HPF-RDI reduction (Winnie, 100 deconvolution iterations) of HD 97048 (UT 2025-05-13, GTO Program 4543), corrected for coronagraphic transmission. Detects the broad disk scattered light but has lower spatial resolution and stronger residual disk contamination than F200W, so the rings are not clearly resolved; no point sources are detected (neither CC1 nor the kink-predicted planet at the dashed region). Upper-right masked region is a masked background star. Scale bar 185 AU; white star = stellar position. Shared colourbar lies outside the panel and was trimmed (panel-only crop)."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-21",
  "plx_mas": 5.4228,
  "mags": {
   "U": 9.03,

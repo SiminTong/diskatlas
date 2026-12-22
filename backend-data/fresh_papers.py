@@ -44,7 +44,9 @@ POS = re.compile(
 CTX = re.compile(
     r"\b(circumstellar|protoplanetary|planet-?forming|transition(al)? dis[ck]|"
     r"debris dis[ck]|dis[ck] around|young stellar object|YSO|T Tauri|Herbig|"
-    r"pre-main[- ]sequence|protostar|substellar companion|directly imaged)\b", re.I)
+    r"pre-main[- ]sequence|protostar|substellar companion|directly imaged|"
+    r"exoplanet\w*|protoplanet\w*|exo-Earth|imaged companion|planet companion|"
+    r"companion candidates?)\b", re.I)
 FAC = re.compile(
     r"\b(SPHERE|GPI|ALMA|NIRC2|JWST|NIRCam|MIRI|SCExAO|CHARIS|VAMPIRES|VISIR|NACO|"
     r"LBTI?|MagAO(-X)?|NICMOS|STIS|WFC3|SMA|VLA|Keck|Subaru|Gemini|VLTI?|GRAVITY|"

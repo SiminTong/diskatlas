@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
 
 env:
-  RELEASE_REF: ${{ github.sha }}
+  RELEASE_REF: release-2026-12-21.2
 
 permissions:
   contents: read

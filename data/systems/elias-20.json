@@ -2,7 +2,8 @@
  "id": "elias-20",
  "name": "Elias 20",
  "alt_names": [
-  "VSSG 1"
+  "VSSG 1",
+  "Elias 2-20"
  ],
  "simbad": "Elia 2-20",
  "ra_deg": 246.57865659084,
@@ -301,10 +302,33 @@
     "bibcode": "2026arXiv261002619C"
    },
    "note": "Panel from the multi-source 286-294 GHz gallery (8''-wide square field of view centred on the emission peak). Roughly circular, well-centred but compact peak, only marginally resolved at the ~1.0-1.2'' SMA beam scale. F(294 GHz) = 195.1 +/- 12.3 mJy, F(278 GHz) = 153.4 +/- 11.7 mJy (visibility-domain fits, Table 4). Table 1: VSSG 1 = Elias 2-20, R_95% = 0.38'' (~52 au at 138 pc), M0, single, group 2. The 286-298 GHz high LSB data come from the SMA 270 GHz tracks 270 GHz-2a (2022-05-23, EXT) and 270 GHz-1 (2023-08-29, COM); the paper does not state which track contributes to which target."
+  },
+  {
+   "image_id": "elias-20_muse-ha-li26",
+   "file": "images/elias-20/elias-20_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2021-07-05",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: Elias 2-20. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
   }
  ],
  "notes": null,
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-16",
  "plx_mas": 7.2713,
  "mags": {
   "G": 18.045555,

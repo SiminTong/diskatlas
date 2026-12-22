@@ -1,0 +1,44 @@
+{
+ "id": "bm-cha",
+ "name": "BM Cha",
+ "alt_names": [
+  "V* BM Cha"
+ ],
+ "simbad": "V* BM Cha",
+ "ra_deg": 197.026123,
+ "dec_deg": -77.9181472,
+ "dist_pc": 194.5,
+ "sptype": "K5",
+ "region": "Chamaeleon",
+ "categories": [
+  "protoplanetary"
+ ],
+ "notes": "Target of the VLT/MUSE H-alpha 60-disk census (Li et al. 2026)",
+ "images": [
+  {
+   "image_id": "bm-cha_muse-ha-li26",
+   "file": "images/bm-cha/bm-cha_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2022-06-30",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: BM Cha. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
+  }
+ ],
+ "planets": [],
+ "last_updated": "2026-12-16"
+}

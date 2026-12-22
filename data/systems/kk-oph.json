@@ -85,12 +85,12 @@
    "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId4108644094240294528.png",
    "note": "Gaia DR4 source_id 4108644094240294528 (match 0.35\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
-    "first_author": "Gaia Collaboration",
-    "year": 2016,
-    "title": "The Gaia mission",
-    "journal": "A&A 595, A1",
-    "arxiv": "1609.04153",
-    "bibcode": "2016A&A...595A...1G"
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
    },
    "epoch": "2014-2020"
   }

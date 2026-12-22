@@ -2,7 +2,8 @@
  "id": "elias-24",
  "name": "Elias 24",
  "alt_names": [
-  "WSB 31"
+  "WSB 31",
+  "Elias 2-24"
  ],
  "simbad": "Elia 2-24",
  "ra_deg": 246.60036924501,
@@ -147,10 +148,33 @@
     "bibcode": "2026arXiv261002619C"
    },
    "note": "Panel from the multi-source 286-294 GHz gallery (8''-wide square field of view centred on the emission peak). The brightest disk in the sample: a bright compact peak with clearly extended 1.0 mm emission, including a second lobe/extension toward the south-west, so it is the most nearly resolved source in this set although still only marginally resolved at the ~1.0-1.2'' SMA beam scale. F(294 GHz) = 617.0 +/- 34.7 mJy, F(278 GHz) = 538.3 +/- 31.2 mJy (visibility-domain fits, Table 4); no peak brightness in mJy/beam is tabulated. Table 1: WSB 31 = Elias 2-24, R_95% = 0.98'' (~133 au at 136 pc), K6, single, group 2. The 286-298 GHz high LSB data come from the SMA 270 GHz tracks 270 GHz-2a (2022-05-23, EXT) and 270 GHz-1 (2023-08-29, COM); the paper does not state which track contributes to which target."
+  },
+  {
+   "image_id": "elias-24_muse-ha-li26",
+   "file": "images/elias-24/elias-24_muse-ha-li26.png",
+   "type": "disk_scattered",
+   "facility": "VLT-MUSE",
+   "instrument": "MUSE",
+   "wavelength_um": 0.656,
+   "wavelength_label": "H-alpha 656.3 nm (three-channel stack); starlight-subtracted disk image",
+   "technique": "high-contrast imaging (MHRSDI starlight subtraction)",
+   "content": "line",
+   "epoch": "2021-07-02",
+   "credit": "Li et al. 2026, Fig. A3 (MUSE H-alpha gallery, crop)",
+   "paper": {
+    "first_author": "Li",
+    "year": 2026,
+    "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H-alpha Census",
+    "journal": "ApJL (accepted)",
+    "arxiv": "2612.00183",
+    "bibcode": "2026arXiv261200183L"
+   },
+   "note": "MUSE H-alpha starlight-subtracted intensity map from the 60-disk H-alpha census (Fig. A3 gallery; three channels centred on 6561.50, 6562.75 and 6564.00 A, smoothed with a 2-pixel = 50 mas Gaussian; yellow star = stellar position, white bar = 100 au; 2.5 arcsec field radius). Target label: Elias 2-24. No companion detected in this panel beyond the disk emission; flux scaled per panel (see label).",
+   "survey": "MUSE-Li"
   }
  ],
  "notes": null,
- "last_updated": "2026-10-06",
+ "last_updated": "2026-12-16",
  "plx_mas": 7.1809,
  "mags": {
   "B": 16.3,

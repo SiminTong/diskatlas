@@ -285,7 +285,7 @@ if [ -f fetch_extra.txt ]; then
   done < fetch_extra.txt
 fi
 # --- SIMBAD coordinates ---
-curl -fsS "https://simbad.cds.unistra.fr/simbad/sim-script" \
+curl -fsS "https://simbad.cfa.harvard.edu/simbad/sim-script" \
   --data-urlencode "script@simbad_script.txt" > ../data/simbad_raw.txt \
   && echo "SIMBAD ok -> data/simbad_raw.txt" || echo "SIMBAD FAILED"
 echo "Done. Next (in the sandbox/agent): python3 parse_simbad.py && python3 extract_sources.py"

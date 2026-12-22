@@ -655,18 +655,40 @@
    "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId156907907082740480.png",
    "note": "Gaia DR4 source_id 156907907082740480 (match 0.36\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
    "paper": {
-    "first_author": "Gaia Collaboration",
-    "year": 2016,
-    "title": "The Gaia mission",
-    "journal": "A&A 595, A1",
-    "arxiv": "1609.04153",
-    "bibcode": "2016A&A...595A...1G"
+    "first_author": "Harrison, D. L.",
+    "year": 2026,
+    "title": "Gaia Data Release 4: Diffuse light imaging",
+    "journal": "A&A (submitted)",
+    "arxiv": "2612.03891",
+    "bibcode": "2026arXiv261203891H"
    },
    "epoch": "2014-2020"
+  },
+  { 
+   "image_id": "gm-aur_vla-ka-9.1mm",
+   "file": "images/gm-aur/gm-aur_vla-ka-9.1mm.png",
+   "type": "disk_mm",
+   "facility": "VLA",
+   "instrument": "Ka band",
+   "wavelength_um": 9100,
+   "wavelength_label": "9.1 mm continuum (VLA Ka band, 70 mas; B40 ring + compact stellar free-free source; B84 noise-dominated)",
+   "technique": "interferometry",
+   "content": "continuum",
+   "epoch": "2020-2023",
+   "credit": "Viscardi et al. 2026, Fig. 1 (crop: right VLA Ka panel)",
+   "paper": {
+    "first_author": "Viscardi",
+    "year": 2026,
+    "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur",
+    "journal": "A&A (accepted)",
+    "arxiv": "2612.26862",
+    "bibcode": "2026arXiv261226862V"
+   },
+   "note": "New high-resolution VLA Ka-band (33 GHz, 9.1 mm) continuum image of GM Aur from V-SHARDS projects 20A-211 (B config, Jul-Sep 2020) and 20B-062 (A config, Dec 2020-Sep 2023), imaged with CASA tclean (mtmfs) and smoothed to the common 70x70 mas beam; rms 1 uJy/beam, peak 23.9 uJy/beam, disk-integrated flux 0.68+-0.02 mJy. Resolves the B40 ring, a compact (<15 au) free-free source at the star, and a ~18% (3.5 sigma) SW azimuthal asymmetry; B84 is noise-dominated in the image (S/N>5 only in the radial profile). Right panel of Fig. 1 (left/center ALMA Band 6/4 panels are re-imaged Huang et al. 2020 data whose bands are already held as gm-aur_alma2020 and gm-aur_alma2020-band4, so not re-ingested). First VLA Ka-band continuum record for GM Aur; existing mm records are ALMA Band 6/4, SMA, PdBI and BIMA."
   }
  ],
  "notes": null,
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-21",
  "plx_mas": 6.3248,
  "mags": {
   "U": 14.59,

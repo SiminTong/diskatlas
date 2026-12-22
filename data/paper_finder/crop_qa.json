@@ -1150,36 +1150,9 @@
    ]
   },
   {
-   "system": "3c-273",
-   "image_id": "3c-273_alma-band3",
-   "file": "images/3c-273/3c-273_alma-band3.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
-   "system": "3c-273",
-   "image_id": "3c-273_alma-band7",
-   "file": "images/3c-273/3c-273_alma-band7.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
    "system": "51-eri",
    "image_id": "51-eri_gpi-k1-2016",
    "file": "images/51-eri/51-eri_gpi-k1-2016.png",
-   "ar": 1.05,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "51-eri",
-   "image_id": "51-eri_nirc2-lp-2015",
-   "file": "images/51-eri/51-eri_nirc2-lp-2015.png",
    "ar": 1.05,
    "flags": [
     "GUTTER_EDGE:L(white)"
@@ -1242,31 +1215,12 @@
    ]
   },
   {
-   "system": "af-lep",
-   "image_id": "af-lep_sphere2023",
-   "file": "images/af-lep/af-lep_sphere2023.png",
-   "ar": 1.05,
-   "flags": [
-    "GUTTER_EDGE:L(white)",
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "af-lep",
-   "image_id": "af-lep_sphere2023-derosa",
-   "file": "images/af-lep/af-lep_sphere2023-derosa.png",
+   "system": "ak-sco",
+   "image_id": "ak-sco_sphere2015",
+   "file": "images/ak-sco/ak-sco_sphere2015.png",
    "ar": 1.0,
    "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "af-lep",
-   "image_id": "af-lep_naco2011-4s",
-   "file": "images/af-lep/af-lep_naco2011-4s.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
+    "GUTTER_EDGE:B(black)"
    ]
   },
   {
@@ -1280,57 +1234,12 @@
    ]
   },
   {
-   "system": "ak-sco",
-   "image_id": "ak-sco_alma-vioque26",
-   "file": "images/ak-sco/ak-sco_alma-vioque26.png",
-   "ar": 0.98,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
    "system": "alpha-sgr",
    "image_id": "alpha-sgr_hd181869-10p4um",
    "file": "images/alpha-sgr/alpha-sgr_hd181869-10p4um.png",
    "ar": 1.02,
    "flags": [
     "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "as-205",
-   "image_id": "as-205_alma-vioque26",
-   "file": "images/as-205/as-205_alma-vioque26.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "as-205",
-   "image_id": "260116202_as_205_alma_b6_co2_1_intint",
-   "file": "images/as-205/260116202_as_205_alma_b6_co2_1_intint.png",
-   "ar": 1.06,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "as-209",
-   "image_id": "as-209_alma_polarization",
-   "file": "images/as-209/as-209_alma_polarization.png",
-   "ar": 1.06,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "as-209",
-   "image_id": "as-209_alma-vioque26",
-   "file": "images/as-209/as-209_alma-vioque26.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -1349,24 +1258,6 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "au-mic",
-   "image_id": "au-mic_alma2013",
-   "file": "images/au-mic/au-mic_alma2013.png",
-   "ar": 0.99,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
-   "system": "au-mic",
-   "image_id": "au-mic_stis-schneider14",
-   "file": "images/au-mic/au-mic_stis-schneider14.png",
-   "ar": 5.16,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
    ]
   },
   {
@@ -1389,15 +1280,6 @@
   },
   {
    "system": "beta-pic",
-   "image_id": "beta-pic_smith1984",
-   "file": "images/beta-pic/beta-pic_smith1984.png",
-   "ar": 1.31,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "beta-pic",
    "image_id": "beta-pic_planetd2026-nircam-f444w",
    "file": "images/beta-pic/beta-pic_planetd2026-nircam-f444w.png",
    "ar": 1.0,
@@ -1407,56 +1289,11 @@
   },
   {
    "system": "beta-pic",
-   "image_id": "beta-pic_planetd2026-sphere-h23",
-   "file": "images/beta-pic/beta-pic_planetd2026-sphere-h23.png",
-   "ar": 1.0,
+   "image_id": "beta-pic_near2023",
+   "file": "images/beta-pic/beta-pic_near2023.png",
+   "ar": 2.01,
    "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
-   "system": "beta-pic",
-   "image_id": "beta-pic_planetd2026-sphere-k12",
-   "file": "images/beta-pic/beta-pic_planetd2026-sphere-k12.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
-   "system": "beta-pic",
-   "image_id": "beta-pic_pacs-70um-vandenbussche10",
-   "file": "images/beta-pic/beta-pic_pacs-70um-vandenbussche10.png",
-   "ar": 0.84,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "beta-pic",
-   "image_id": "beta-pic_pacs-100um-vandenbussche10",
-   "file": "images/beta-pic/beta-pic_pacs-100um-vandenbussche10.png",
-   "ar": 0.84,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "beta-pic",
-   "image_id": "beta-pic_pacs-160um-vandenbussche10",
-   "file": "images/beta-pic/beta-pic_pacs-160um-vandenbussche10.png",
-   "ar": 0.84,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "beta-pic",
-   "image_id": "beta-pic_stis-1997-avsar24",
-   "file": "images/beta-pic/beta-pic_stis-1997-avsar24.png",
-   "ar": 0.95,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -1488,6 +1325,15 @@
    ]
   },
   {
+   "system": "beta-pic",
+   "image_id": "beta-pic_naco2009",
+   "file": "images/beta-pic/beta-pic_naco2009.png",
+   "ar": 1.4,
+   "flags": [
+    "MULTIPANEL:Hdiv@158/343"
+   ]
+  },
+  {
    "system": "bhr71-irs1",
    "image_id": "bhr71-irs1_edisk",
    "file": "images/bhr71-irs1/bhr71-irs1_edisk.png",
@@ -1507,20 +1353,20 @@
   },
   {
    "system": "bhr71-irs2",
-   "image_id": "bhr71-irs2_c18o21-mom0",
-   "file": "images/bhr71-irs2/bhr71-irs2_c18o21-mom0.png",
-   "ar": 1.31,
+   "image_id": "bhr71-irs2_joysplus-co-mom1",
+   "file": "images/bhr71-irs2/bhr71-irs2_joysplus-co-mom1.png",
+   "ar": 1.28,
    "flags": [
-    "GUTTER_EDGE:L(white)"
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
    "system": "bhr71-irs2",
-   "image_id": "bhr71-irs2_c18o21-mom1",
-   "file": "images/bhr71-irs2/bhr71-irs2_c18o21-mom1.png",
-   "ar": 0.8,
+   "image_id": "bhr71-irs2_joysplus-h2-mom1",
+   "file": "images/bhr71-irs2/bhr71-irs2_joysplus-h2-mom1.png",
+   "ar": 1.28,
    "flags": [
-    "GUTTER_EDGE:L(black)"
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -1606,15 +1452,6 @@
   },
   {
    "system": "cida-9",
-   "image_id": "cida-9_alma-vioque26",
-   "file": "images/cida-9/cida-9_alma-vioque26.png",
-   "ar": 0.98,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "cida-9",
    "image_id": "cida-9_alma2023-b6",
    "file": "images/cida-9/cida-9_alma2023-b6.png",
    "ar": 1.17,
@@ -1656,15 +1493,6 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
-   "system": "cy-tau",
-   "image_id": "cy-tau_vla-8.8mm",
-   "file": "images/cy-tau/cy-tau_vla-8.8mm.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
    ]
   },
   {
@@ -1974,15 +1802,6 @@
    ]
   },
   {
-   "system": "gm-aur",
-   "image_id": "gm-aur_sma2009",
-   "file": "images/gm-aur/gm-aur_sma2009.png",
-   "ar": 1.15,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
    "system": "gomez-hamburger",
    "image_id": "gomez-hamburger_law26-cont09mm",
    "file": "images/gomez-hamburger/gomez-hamburger_law26-cont09mm.png",
@@ -2119,15 +1938,6 @@
    ]
   },
   {
-   "system": "hbc-494",
-   "image_id": "hbc-494_alma2023",
-   "file": "images/hbc-494/hbc-494_alma2023.png",
-   "ar": 1.04,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
    "system": "hd-100453",
    "image_id": "hd-100453_sphere-ks-rdi",
    "file": "images/hd-100453/hd-100453_sphere-ks-rdi.png",
@@ -2246,15 +2056,6 @@
   },
   {
    "system": "hd-106906",
-   "image_id": "hd-106906_zhou2020-wfc3",
-   "file": "images/hd-106906/hd-106906_zhou2020-wfc3.png",
-   "ar": 1.16,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-106906",
    "image_id": "hd-106906_gpi-j-pol",
    "file": "images/hd-106906/hd-106906_gpi-j-pol.png",
    "ar": 1.01,
@@ -2323,6 +2124,15 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(black)"
+   ]
+  },
+  {
+   "system": "hd-114082",
+   "image_id": "hd-114082_gpi-h-i-hom24",
+   "file": "images/hd-114082/hd-114082_gpi-h-i-hom24.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -2618,15 +2428,6 @@
   },
   {
    "system": "hd-135344b",
-   "image_id": "hd-135344b_alma-vioque26",
-   "file": "images/hd-135344b/hd-135344b_alma-vioque26.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "hd-135344b",
    "image_id": "260610624_hd_135344b_sphere_yjh_2015",
    "file": "images/hd-135344b/260610624_hd_135344b_sphere_yjh_2015.png",
    "ar": 1.0,
@@ -2661,6 +2462,15 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "hd-135344b",
+   "image_id": "hd-135344b_nircam-f200w",
+   "file": "images/hd-135344b/hd-135344b_nircam-f200w.png",
+   "ar": 0.87,
+   "flags": [
+    "GUTTER_EDGE:B(white)"
    ]
   },
   {
@@ -2701,16 +2511,6 @@
   },
   {
    "system": "hd-141569",
-   "image_id": "hd-141569_acs2003",
-   "file": "images/hd-141569/hd-141569_acs2003.png",
-   "ar": 1.05,
-   "flags": [
-    "GUTTER_EDGE:T(black)",
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-141569",
    "image_id": "hd-141569_sphere-rdi-xie22",
    "file": "images/hd-141569/hd-141569_sphere-rdi-xie22.png",
    "ar": 1.0,
@@ -2744,15 +2544,6 @@
    "flags": [
     "GUTTER_EDGE:T(black)",
     "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-142527",
-   "image_id": "hd-142527_alma2013",
-   "file": "images/hd-142527/hd-142527_alma2013.png",
-   "ar": 0.88,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -2884,15 +2675,6 @@
   },
   {
    "system": "hd-146897",
-   "image_id": "hd-146897_gpi-j-pol",
-   "file": "images/hd-146897/hd-146897_gpi-j-pol.png",
-   "ar": 0.99,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-146897",
    "image_id": "hd-146897_gpi-k1-pol",
    "file": "images/hd-146897/hd-146897_gpi-k1-pol.png",
    "ar": 0.99,
@@ -2925,15 +2707,6 @@
    "ar": 1.02,
    "flags": [
     "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "hd-15745",
-   "image_id": "hd-15745_stis-schneider14",
-   "file": "images/hd-15745/hd-15745_stis-schneider14.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
    ]
   },
   {
@@ -3010,15 +2783,6 @@
   },
   {
    "system": "hd-163296",
-   "image_id": "hd-163296_mircx-jul20",
-   "file": "images/hd-163296/hd-163296_mircx-jul20.png",
-   "ar": 0.83,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
-   "system": "hd-163296",
    "image_id": "hd163296_2601_10631_c2h_channels",
    "file": "images/hd-163296/hd163296_2601_10631_c2h_channels.png",
    "ar": 3.93,
@@ -3054,12 +2818,21 @@
    ]
   },
   {
-   "system": "hd-169142",
-   "image_id": "hd-169142_sphere-ks-rdi",
-   "file": "images/hd-169142/hd-169142_sphere-ks-rdi.png",
-   "ar": 0.93,
+   "system": "hd-163296",
+   "image_id": "260220346_hd_163296_sphere_k_20220707",
+   "file": "images/hd-163296/260220346_hd_163296_sphere_k_20220707.png",
+   "ar": 1.0,
    "flags": [
-    "GUTTER_EDGE:L(white)"
+    "GUTTER_EDGE:R(black)"
+   ]
+  },
+  {
+   "system": "hd-163296",
+   "image_id": "hd-163296_alma-band1-gpuvmem",
+   "file": "images/hd-163296/hd-163296_alma-band1-gpuvmem.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -3073,38 +2846,11 @@
   },
   {
    "system": "hd-169142",
-   "image_id": "hd-169142_sphere-rdi-xie22",
-   "file": "images/hd-169142/hd-169142_sphere-rdi-xie22.png",
-   "ar": 1.01,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "hd-169142",
    "image_id": "hd-169142_visir2021",
    "file": "images/hd-169142/hd-169142_visir2021.png",
    "ar": 1.06,
    "flags": [
     "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "hd-169142",
-   "image_id": "hd-169142_macias2019-band3",
-   "file": "images/hd-169142/hd-169142_macias2019-band3.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "hd-169142",
-   "image_id": "hd-169142_alma-b7-macias19",
-   "file": "images/hd-169142/hd-169142_alma-b7-0.89mm-macias19.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
    ]
   },
   {
@@ -3118,20 +2864,20 @@
   },
   {
    "system": "hd-169142",
-   "image_id": "hd-169142_ifs-2015",
-   "file": "images/hd-169142/hd-169142_ifs-2015.png",
-   "ar": 0.95,
+   "image_id": "hd-169142_yoshida26-b6",
+   "file": "images/hd-169142/hd-169142_yoshida26-b6.png",
+   "ar": 0.93,
    "flags": [
-    "GUTTER_EDGE:B(white)"
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
    "system": "hd-169142",
-   "image_id": "hd-169142_ifs-2019",
-   "file": "images/hd-169142/hd-169142_ifs-2019.png",
-   "ar": 1.01,
+   "image_id": "hd-169142_yoshida26-co21-mom0",
+   "file": "images/hd-169142/hd-169142_yoshida26-co21-mom0.png",
+   "ar": 0.93,
    "flags": [
-    "GUTTER_EDGE:R(black)"
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -3181,21 +2927,21 @@
    ]
   },
   {
-   "system": "hd-207129",
-   "image_id": "hd-207129_stis-debes19",
-   "file": "images/hd-207129/hd-207129_stis-debes19.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
    "system": "hd-216956c",
    "image_id": "hd-216956c_stis-2014",
    "file": "images/hd-216956c/hd-216956c_stis-2014.png",
    "ar": 0.81,
    "flags": [
     "GUTTER_EDGE:R(black)"
+   ]
+  },
+  {
+   "system": "hd-32297",
+   "image_id": "hd-32297_gpi-hom24",
+   "file": "images/hd-32297/hd-32297_gpi-hom24.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -3231,7 +2977,25 @@
    "file": "images/hd-32297/hd-32297_gpi-h-i-hom24.png",
    "ar": 1.0,
    "flags": [
-    "GUTTER_EDGE:L(black)"
+    "GUTTER_EDGE:R(white)"
+   ]
+  },
+  {
+   "system": "hd-32297",
+   "image_id": "hd-32297_gpi-k1-i-hom24",
+   "file": "images/hd-32297/hd-32297_gpi-k1-i-hom24.png",
+   "ar": 1.0,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
+   ]
+  },
+  {
+   "system": "hd-32297",
+   "image_id": "hd-32297_palomar-wcs2009",
+   "file": "images/hd-32297/hd-32297_palomar-wcs2009.png",
+   "ar": 1.14,
+   "flags": [
+    "GUTTER_EDGE:B(white)"
    ]
   },
   {
@@ -3254,29 +3018,11 @@
   },
   {
    "system": "hd-34282",
-   "image_id": "hd-34282_sphere-ks-rdi",
-   "file": "images/hd-34282/hd-34282_sphere-ks-rdi.png",
-   "ar": 1.04,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "hd-34282",
    "image_id": "hd-34282_keck-vortex-2024",
    "file": "images/hd-34282/hd-34282_keck-vortex-2024.png",
-   "ar": 1.01,
+   "ar": 0.97,
    "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-34282",
-   "image_id": "hd-34282_sphere-rdi-xie22",
-   "file": "images/hd-34282/hd-34282_sphere-rdi-xie22.png",
-   "ar": 0.99,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -3321,23 +3067,14 @@
    "file": "images/hd-35841/hd-35841_gpi-hom24.png",
    "ar": 1.0,
    "flags": [
-    "GUTTER_EDGE:B(black)"
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
    "system": "hd-35841",
-   "image_id": "hd-35841_gpi-j-pol",
-   "file": "images/hd-35841/hd-35841_gpi-j-pol.png",
-   "ar": 1.01,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-35841",
-   "image_id": "hd-35841_gpi-k1-pol",
-   "file": "images/hd-35841/hd-35841_gpi-k1-pol.png",
-   "ar": 1.01,
+   "image_id": "hd-35841_gpi-h-i-hom24",
+   "file": "images/hd-35841/hd-35841_gpi-h-i-hom24.png",
+   "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:R(white)"
    ]
@@ -3361,15 +3098,6 @@
    ]
   },
   {
-   "system": "hd-60584",
-   "image_id": "hd-60584_sphere-ifs-yj",
-   "file": "images/hd-60584/hd-60584_sphere-ifs-yj.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
    "system": "hd-61005",
    "image_id": "hd-61005_sphere2016",
    "file": "images/hd-61005/hd-61005_sphere2016.png",
@@ -3379,55 +3107,10 @@
    ]
   },
   {
-   "system": "hd-61005",
-   "image_id": "hd-61005_naco2011",
-   "file": "images/hd-61005/hd-61005_naco2011.png",
-   "ar": 2.33,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-61005",
-   "image_id": "hd-61005_scuba2-850um-sons",
-   "file": "images/hd-61005/hd-61005_scuba2-850um-sons.png",
-   "ar": 1.08,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "hd-61005",
-   "image_id": "hd-61005_gpi-j-pol",
-   "file": "images/hd-61005/hd-61005_gpi-j-pol.png",
-   "ar": 1.02,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "hd-61005",
-   "image_id": "hd-61005_gpi-k1-pol",
-   "file": "images/hd-61005/hd-61005_gpi-k1-pol.png",
-   "ar": 1.02,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
    "system": "hd-71155",
    "image_id": "hd-71155_10p4um",
    "file": "images/hd-71155/hd-71155_10p4um.png",
    "ar": 1.02,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "hd-92945",
-   "image_id": "hd-92945_jwst-nircam-f200w",
-   "file": "images/hd-92945/hd-92945_jwst-nircam-f200w.png",
-   "ar": 1.06,
    "flags": [
     "GUTTER_EDGE:R(black)"
    ]
@@ -3769,15 +3452,6 @@
   },
   {
    "system": "hr-8799",
-   "image_id": "hr-8799_nircam-f460m",
-   "file": "images/hr-8799/hr-8799_nircam-f460m.png",
-   "ar": 0.91,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "hr-8799",
    "image_id": "hr-8799_lbt-pisces-h",
    "file": "images/hr-8799/hr-8799_lbt-pisces-h.png",
    "ar": 1.1,
@@ -3877,15 +3551,6 @@
    ]
   },
   {
-   "system": "hv-tau-c",
-   "image_id": "hv-tau-c_alma-b7-887um-pathak26",
-   "file": "images/hv-tau-c/hv-tau-c_alma-b7-887um-pathak26.png",
-   "ar": 1.15,
-   "flags": [
-    "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
    "system": "iras-04125",
    "image_id": "iras-04125_alma-vioque26",
    "file": "images/iras-04125/iras-04125_alma-vioque26.png",
@@ -3922,33 +3587,6 @@
    ]
   },
   {
-   "system": "iras-04302-2247",
-   "image_id": "iras-04302-2247_nicmos2003",
-   "file": "images/iras-04302-2247/iras-04302-2247_nicmos2003.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "iras-08544-4431",
-   "image_id": "iras-08544-4431_sphere_zimpol",
-   "file": "images/iras-08544-4431/iras-08544-4431_sphere_zimpol.png",
-   "ar": 1.03,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "iras-15398-3359",
-   "image_id": "iras-15398-3359_miri-f1000w",
-   "file": "images/iras-15398-3359/iras-15398-3359_miri-f1000w.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
    "system": "iras-16293-2422",
    "image_id": "iras-16293-2422_alma1-3mm-pol",
    "file": "images/iras-16293-2422/iras-16293-2422_alma1-3mm-pol.png",
@@ -3964,24 +3602,6 @@
    "ar": 1.39,
    "flags": [
     "GUTTER_EDGE:B(black)"
-   ]
-  },
-  {
-   "system": "iras-23077-6707",
-   "image_id": "iras-23077-6707_hst-f606w",
-   "file": "images/iras-23077-6707/iras-23077-6707_hst-f606w.png",
-   "ar": 0.96,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "iras-23077-6707",
-   "image_id": "iras-23077-6707_hst-f814w",
-   "file": "images/iras-23077-6707/iras-23077-6707_hst-f814w.png",
-   "ar": 0.97,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
    ]
   },
   {
@@ -4009,15 +3629,6 @@
    "ar": 0.95,
    "flags": [
     "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "irc-10216",
-   "image_id": "irc-10216_hst-2016-f098m",
-   "file": "images/irc-10216/irc-10216_hst-2016-f098m.png",
-   "ar": 1.02,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -4093,15 +3704,6 @@
    ]
   },
   {
-   "system": "j04343128",
-   "image_id": "j04343128_alma-vioque26",
-   "file": "images/j04343128/j04343128_alma-vioque26.png",
-   "ar": 0.98,
-   "flags": [
-    "GUTTER_EDGE:B(white)"
-   ]
-  },
-  {
    "system": "j05080709",
    "image_id": "j05080709_alma-vioque26",
    "file": "images/j05080709/j05080709_alma-vioque26.png",
@@ -4126,15 +3728,6 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "j16102955",
-   "image_id": "j16102955_alma-vioque26",
-   "file": "images/j16102955/j16102955_alma-vioque26.png",
-   "ar": 0.98,
-   "flags": [
-    "GUTTER_EDGE:B(white)"
    ]
   },
   {
@@ -4193,20 +3786,20 @@
   },
   {
    "system": "l1527-irs",
-   "image_id": "l1527-irs_ch3oh-vth26",
-   "file": "images/l1527-irs/l1527-irs_ch3oh-vth26.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "l1527-irs",
    "image_id": "l1527-irs_h13cop32-vth26",
    "file": "images/l1527-irs/l1527-irs_h13cop32-vth26.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(white)"
+   ]
+  },
+  {
+   "system": "lkca-15",
+   "image_id": "lkca-15_keck-vortex-2024",
+   "file": "images/lkca-15/lkca-15_keck-vortex-2024.png",
+   "ar": 0.96,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -4257,20 +3850,12 @@
   },
   {
    "system": "lkca-15",
-   "image_id": "lkca-15_halpha-ks-lp-composite",
-   "file": "images/lkca-15/lkca-15_halpha-ks-lp-composite.png",
-   "ar": 0.99,
+   "image_id": "lkca-15_sphere-zimpol2015",
+   "file": "images/lkca-15/lkca-15_sphere-zimpol2015.png",
+   "ar": 0.53,
    "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "lkha-233",
-   "image_id": "lkha-233_hstfoc1995",
-   "file": "images/lkha-233/lkha-233_hstfoc1995.png",
-   "ar": 0.89,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
+    "GUTTER_EDGE:R(white)",
+    "MULTIPANEL:Hdiv@120/480"
    ]
   },
   {
@@ -4302,15 +3887,6 @@
   },
   {
    "system": "lkha-330",
-   "image_id": "lkha-330_13co21-mom0",
-   "file": "images/lkha-330/lkha-330_13co21-mom0.png",
-   "ar": 0.77,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "lkha-330",
    "image_id": "lkha-330_c18o21-mom0",
    "file": "images/lkha-330/lkha-330_c18o21-mom0.png",
    "ar": 0.78,
@@ -4325,15 +3901,6 @@
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "mho6",
-   "image_id": "mho6_12co",
-   "file": "images/mho6/mho6_12co.png",
-   "ar": 1.06,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
    ]
   },
   {
@@ -4373,15 +3940,6 @@
    ]
   },
   {
-   "system": "mwc-480",
-   "image_id": "mwc480_2602_19941_b3_3000um",
-   "file": "images/mwc-480/mwc480_2602_19941_b3_3000um.png",
-   "ar": 1.2,
-   "flags": [
-    "GUTTER_EDGE:B(white)"
-   ]
-  },
-  {
    "system": "mwc-614",
    "image_id": "mwc-614_gemini-lights",
    "file": "images/mwc-614/mwc-614_gemini-lights.png",
@@ -4392,11 +3950,11 @@
   },
   {
    "system": "mwc-758",
-   "image_id": "mwc-758_sphere-ks-rdi",
-   "file": "images/mwc-758/mwc-758_sphere-ks-rdi.png",
-   "ar": 0.93,
+   "image_id": "mwc-758_keck-vortex-2024",
+   "file": "images/mwc-758/mwc-758_keck-vortex-2024.png",
+   "ar": 0.96,
    "flags": [
-    "GUTTER_EDGE:R(white)"
+    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -4571,15 +4129,6 @@
    ]
   },
   {
-   "system": "oph-163131",
-   "image_id": "oph-163131_wfc3-f475w-2021",
-   "file": "images/oph-163131/oph-163131_wfc3-f475w-2021.png",
-   "ar": 1.14,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
    "system": "oph-emb-6",
    "image_id": "oph-emb-6_alma1-3mm-pol",
    "file": "images/oph-emb-6/oph-emb-6_alma1-3mm-pol.png",
@@ -4617,65 +4166,11 @@
   },
   {
    "system": "oph-irs-48",
-   "image_id": "oph-irs-48_comics2018",
-   "file": "images/oph-irs-48/oph-irs-48_comics2018.png",
-   "ar": 1.13,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
    "image_id": "oph-irs-48_alma-vioque26",
    "file": "images/oph-irs-48/oph-irs-48_alma-vioque26.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
-   "image_id": "180402145_oph_irs_48_10_46um",
-   "file": "images/oph-irs-48/180402145_oph_irs_48_10_46um.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
-   "image_id": "180402145_oph_irs_48_12_4um",
-   "file": "images/oph-irs-48/180402145_oph_irs_48_12_4um.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
-   "image_id": "180402145_oph_irs_48_12_81um",
-   "file": "images/oph-irs-48/180402145_oph_irs_48_12_81um.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
-   "image_id": "180402145_oph_irs_48_17_7um",
-   "file": "images/oph-irs-48/180402145_oph_irs_48_17_7um.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "oph-irs-48",
-   "image_id": "180402145_oph_irs_48_24_6um",
-   "file": "images/oph-irs-48/180402145_oph_irs_48_24_6um.png",
-   "ar": 1.12,
-   "flags": [
-    "GUTTER_EDGE:R(black)"
    ]
   },
   {
@@ -4694,6 +4189,24 @@
    "ar": 1.44,
    "flags": [
     "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "oph-irs67",
+   "image_id": "oph-irs67_c17o32-mom1",
+   "file": "images/oph-irs67/oph-irs67_c17o32-mom1.png",
+   "ar": 1.36,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
+   ]
+  },
+  {
+   "system": "oph-irs67",
+   "image_id": "oph-irs67_h13co43-mom1",
+   "file": "images/oph-irs67/oph-irs67_h13co43-mom1.png",
+   "ar": 1.36,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -4868,15 +4381,6 @@
    ]
   },
   {
-   "system": "per-emb-4",
-   "image_id": "per-emb-4_n2hp",
-   "file": "images/per-emb-4/per-emb-4_n2hp.png",
-   "ar": 1.08,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
    "system": "per-emb-5",
    "image_id": "per-emb-5_alma1-2mm",
    "file": "images/per-emb-5/per-emb-5_alma1-2mm.png",
@@ -4931,15 +4435,6 @@
    ]
   },
   {
-   "system": "pg-1116-215",
-   "image_id": "pg-1116-215_nicmos2009",
-   "file": "images/pg-1116-215/pg-1116-215_nicmos2009.png",
-   "ar": 3.48,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
    "system": "pg-1126-041",
    "image_id": "pg-1126-041_co21",
    "file": "images/pg-1126-041/pg-1126-041_co21.png",
@@ -4964,15 +4459,6 @@
    "ar": 0.96,
    "flags": [
     "GUTTER_EDGE:R(black)"
-   ]
-  },
-  {
-   "system": "pg-1307-085",
-   "image_id": "pg-1307-085_nicmos2009",
-   "file": "images/pg-1307-085/pg-1307-085_nicmos2009.png",
-   "ar": 3.48,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
    ]
   },
   {
@@ -5089,15 +4575,6 @@
    "image_id": "rx-j1633-9-2442_alma-vioque26",
    "file": "images/rx-j1633-9-2442/rx-j1633-9-2442_alma-vioque26.png",
    "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
-   ]
-  },
-  {
-   "system": "ry-lup",
-   "image_id": "ry-lup_sphere2018",
-   "file": "images/ry-lup/ry-lup_sphere2018.png",
-   "ar": 1.15,
    "flags": [
     "GUTTER_EDGE:L(white)"
    ]
@@ -5241,15 +4718,6 @@
    ]
   },
   {
-   "system": "serpens-s68n",
-   "image_id": "serpens-s68n_calypso3mm",
-   "file": "images/serpens-s68n/serpens-s68n_calypso3mm.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
    "system": "serpens-smm11",
    "image_id": "serpens-smm11_12co-jet",
    "file": "images/serpens-smm11/serpens-smm11_12co-jet.png",
@@ -5259,12 +4727,30 @@
    ]
   },
   {
+   "system": "sr-21",
+   "image_id": "sr-21_sphere2020-j",
+   "file": "images/sr-21/sr-21_sphere2020-j.png",
+   "ar": 0.88,
+   "flags": [
+    "GUTTER_EDGE:B(white)"
+   ]
+  },
+  {
    "system": "sr-22",
    "image_id": "sr-22_odisea_b6cont",
    "file": "images/sr-22/sr-22_odisea_b6cont.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:B(black)"
+   ]
+  },
+  {
+   "system": "sr-24s",
+   "image_id": "sr-24s_carma1300",
+   "file": "images/sr-24s/sr-24s_carma1300.png",
+   "ar": 1.1,
+   "flags": [
+    "GUTTER_EDGE:L(white)"
    ]
   },
   {
@@ -5284,6 +4770,24 @@
    "flags": [
     "GUTTER_EDGE:T(black)",
     "GUTTER_EDGE:L(white)"
+   ]
+  },
+  {
+   "system": "sstc2d-j182959.3+011402-smm-3",
+   "image_id": "sstc2d-j182959.3+011402-smm-3_joysplus-co-mom1",
+   "file": "images/sstc2d-j182959.3+011402-smm-3/sstc2d-j182959.3+011402-smm-3_joysplus-co-mom1.png",
+   "ar": 1.28,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
+   ]
+  },
+  {
+   "system": "sstc2d-j182959.3+011402-smm-3",
+   "image_id": "sstc2d-j182959.3+011402-smm-3_joysplus-h2-mom1",
+   "file": "images/sstc2d-j182959.3+011402-smm-3/sstc2d-j182959.3+011402-smm-3_joysplus-h2-mom1.png",
+   "ar": 1.28,
+   "flags": [
+    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -5333,38 +4837,11 @@
   },
   {
    "system": "sz-65",
-   "image_id": "sz-65_12co21-mom0",
-   "file": "images/sz-65/sz-65_12co21-mom0.png",
-   "ar": 1.02,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "sz-65",
    "image_id": "sz-65_jwst-miri_h2s7",
    "file": "images/sz-65/sz-65_jwst-miri_h2s7.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "sz-66",
-   "image_id": "sz-66_12co21-mom0",
-   "file": "images/sz-66/sz-66_12co21-mom0.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "sz-66",
-   "image_id": "sz-66_13co21-mom0",
-   "file": "images/sz-66/sz-66_13co21-mom0.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:L(white)"
    ]
   },
   {
@@ -5404,15 +4881,6 @@
    ]
   },
   {
-   "system": "sz-91",
-   "image_id": "sz-91_seeds",
-   "file": "images/sz-91/sz-91_seeds.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(black)"
-   ]
-  },
-  {
    "system": "sz-95",
    "image_id": "sz-95_alma-agepro",
    "file": "images/sz-95/sz-95_alma-agepro.png",
@@ -5431,6 +4899,16 @@
    ]
   },
   {
+   "system": "sz-cha",
+   "image_id": "sz-cha_muse-ha-li26",
+   "file": "images/sz-cha/sz-cha_muse-ha-li26.png",
+   "ar": 1.01,
+   "flags": [
+    "GUTTER_EDGE:T(black)",
+    "GUTTER_EDGE:L(white)"
+   ]
+  },
+  {
    "system": "t-cha",
    "image_id": "t-cha_sphere2017",
    "file": "images/t-cha/t-cha_sphere2017.png",
@@ -5441,11 +4919,20 @@
   },
   {
    "system": "t-cha",
-   "image_id": "t-cha_naco-sam-lp-2010",
-   "file": "images/t-cha/t-cha_naco-sam-lp-2010.png",
-   "ar": 1.03,
+   "image_id": "t-cha_naco-sam-lp-2011",
+   "file": "images/t-cha/t-cha_naco-sam-lp-2011.png",
+   "ar": 0.8,
    "flags": [
-    "GUTTER_EDGE:L(white)"
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "t-cha",
+   "image_id": "t-cha_naco-sam-ks-2011",
+   "file": "images/t-cha/t-cha_naco-sam-ks-2011.png",
+   "ar": 0.8,
+   "flags": [
+    "GUTTER_EDGE:B(white)"
    ]
   },
   {
@@ -5469,38 +4956,11 @@
   },
   {
    "system": "tw-hya",
-   "image_id": "tw-hya_eris2025",
-   "file": "images/tw-hya/tw-hya_eris2025.png",
-   "ar": 1.22,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "tw-hya",
    "image_id": "tw-hya_f160w",
    "file": "images/tw-hya/tw-hya_f160w.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
-   "system": "tw-hya",
-   "image_id": "tw-hya_f200w-lin26",
-   "file": "images/tw-hya/tw-hya_f200w-lin26.png",
-   "ar": 1.01,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "tw-hya",
-   "image_id": "tw-hya_f356w-lin26",
-   "file": "images/tw-hya/tw-hya_f356w-lin26.png",
-   "ar": 1.01,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
    ]
   },
   {
@@ -5522,28 +4982,19 @@
    ]
   },
   {
-   "system": "twa-10",
-   "image_id": "twa-10_f444w-crotts26",
-   "file": "images/twa-10/twa-10_f444w-crotts26.png",
-   "ar": 1.05,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "twa-25",
-   "image_id": "twa-25_f200w-crotts26",
-   "file": "images/twa-25/twa-25_f200w-crotts26.png",
-   "ar": 1.05,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
    "system": "twa-25",
    "image_id": "twa-25_f444w-crotts26",
    "file": "images/twa-25/twa-25_f444w-crotts26.png",
    "ar": 1.05,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "twa-7",
+   "image_id": "twa-7_sphere2021",
+   "file": "images/twa-7/twa-7_sphere2021.png",
+   "ar": 0.98,
    "flags": [
     "GUTTER_EDGE:T(white)"
    ]
@@ -5631,15 +5082,6 @@
   },
   {
    "system": "v1094-sco",
-   "image_id": "v1094-sco_ksrdi_qphi",
-   "file": "images/v1094-sco/v1094-sco_ksrdi_qphi.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:B(white)"
-   ]
-  },
-  {
-   "system": "v1094-sco",
    "image_id": "v1094-sco_alma-b6-priism",
    "file": "images/v1094-sco/v1094-sco_alma-b6-priism.png",
    "ar": 1.01,
@@ -5649,30 +5091,21 @@
    ]
   },
   {
-   "system": "v1247-ori",
-   "image_id": "v1247-ori_sphere-ks-rdi",
-   "file": "images/v1247-ori/v1247-ori_sphere-ks-rdi.png",
-   "ar": 0.98,
-   "flags": [
-    "GUTTER_EDGE:R(white)"
-   ]
-  },
-  {
-   "system": "v4046-sgr",
-   "image_id": "v4046-sgr_dartts-s",
-   "file": "images/v4046-sgr/v4046-sgr_dartts-s.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
    "system": "v4046-sgr",
    "image_id": "v4046-sgr_alma-vioque26",
    "file": "images/v4046-sgr/v4046-sgr_alma-vioque26.png",
    "ar": 1.0,
    "flags": [
     "GUTTER_EDGE:B(white)"
+   ]
+  },
+  {
+   "system": "v721-cra",
+   "image_id": "v721-cra_muse-ha-li26",
+   "file": "images/v721-cra/v721-cra_muse-ha-li26.png",
+   "ar": 1.01,
+   "flags": [
+    "GUTTER_EDGE:L(white)"
    ]
   },
   {
@@ -5700,6 +5133,15 @@
    "ar": 0.98,
    "flags": [
     "GUTTER_EDGE:B(white)"
+   ]
+  },
+  {
+   "system": "v960-mon",
+   "image_id": "v960mon_2504_05439_c18o_mom0",
+   "file": "images/v960-mon/v960mon_2504_05439_c18o_mom0.png",
+   "ar": 0.86,
+   "flags": [
+    "GUTTER_EDGE:B(black)"
    ]
   },
   {
@@ -5739,6 +5181,24 @@
    ]
   },
   {
+   "system": "waoph-6",
+   "image_id": "waoph-6_alma-b6-2021-clean",
+   "file": "images/waoph-6/waoph-6_alma-b6-2021-clean.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
+   "system": "waoph-6",
+   "image_id": "waoph-6_alma-b6-2025-clean",
+   "file": "images/waoph-6/waoph-6_alma-b6-2025-clean.png",
+   "ar": 0.93,
+   "flags": [
+    "GUTTER_EDGE:T(white)"
+   ]
+  },
+  {
    "system": "wispit-2",
    "image_id": "wispit-2_benisty26-cont088mm",
    "file": "images/wispit-2/wispit-2_benisty26-cont088mm.png",
@@ -5754,33 +5214,6 @@
    "ar": 0.84,
    "flags": [
     "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "wispit-2",
-   "image_id": "wispit-2_benisty26-12co-mom1",
-   "file": "images/wispit-2/wispit-2_benisty26-12co-mom1.png",
-   "ar": 0.84,
-   "flags": [
-    "GUTTER_EDGE:T(white)"
-   ]
-  },
-  {
-   "system": "wispit-2",
-   "image_id": "wispit-2_vdm26-cont",
-   "file": "images/wispit-2/wispit-2_vdm26-cont.png",
-   "ar": 1.18,
-   "flags": [
-    "GUTTER_EDGE:L(black)"
-   ]
-  },
-  {
-   "system": "wispit-2",
-   "image_id": "wispit-2_vdm26-12co-mom0",
-   "file": "images/wispit-2/wispit-2_vdm26-12co-mom0.png",
-   "ar": 1.18,
-   "flags": [
-    "GUTTER_EDGE:L(black)"
    ]
   },
   {
@@ -5926,18 +5359,9 @@
    "flags": [
     "GUTTER_EDGE:B(black)"
    ]
-  },
-  {
-   "system": "zz-tau",
-   "image_id": "zz-tau_alma-vioque26",
-   "file": "images/zz-tau/zz-tau_alma-vioque26.png",
-   "ar": 1.0,
-   "flags": [
-    "GUTTER_EDGE:B(white)"
-   ]
   }
  ],
- "n_ok": 4145,
- "n_total": 4801,
+ "n_ok": 4315,
+ "n_total": 4907,
  "missing": []
 }
