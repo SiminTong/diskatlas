@@ -11,13 +11,15 @@ name: Deploy to GitHub Pages
 # this workflow, but both jobs check out RELEASE_REF, so the deploy is
 # idempotent until the pin changes. To re-pin (e.g. after the next release):
 # update RELEASE_REF here — or delete the two `ref:` lines to track master.
+# TEMPORARY (gaia-dr4-preview branch only): deploy this branch's HEAD to the
+# fork's own Pages site for testing. Do not merge this commit.
 on:
   push:
-    branches: [master]
+    branches: [gaia-dr4-preview]
   workflow_dispatch:
 
 env:
-  RELEASE_REF: release-2026-12-05
+  RELEASE_REF: ${{ github.sha }}
 
 permissions:
   contents: read

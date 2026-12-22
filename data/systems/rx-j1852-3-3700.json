@@ -170,10 +170,34 @@
    },
    "epoch": "2016-09-22",
    "note": "Archival ALMA Band 3 (~3 mm; four continuum windows 91.5-103.5 GHz, project 2015.1.01083.S, PI Morino) observed 2016-09-22. Left panel of Fig. 8 (observed image); middle panel is the model and the right panel radial cuts were not used."
+  },
+  {
+   "image_id": "rx-j1852-3-3700_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/rx-j1852-3-3700/rx-j1852-3-3700_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId6731011315385156224.png",
+   "note": "Gaia DR4 source_id 6731011315385156224 (match 0.65\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": null,
- "last_updated": "2026-09-15",
+ "last_updated": "2026-12-11",
  "plx_mas": 6.7986,
  "mags": {
   "B": 12.7,

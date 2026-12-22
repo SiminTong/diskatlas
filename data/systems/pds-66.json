@@ -598,10 +598,34 @@
     "bibcode": "2026ApJ...999L..22Y"
    },
    "epoch": "2024-05"
+  },
+  {
+   "image_id": "pds-66_gaia_dr4",
+   "type": "disk_scattered",
+   "facility": "Gaia",
+   "instrument": "DR4",
+   "wavelength_um": 0.64,
+   "wavelength_label": "Gaia G band (0.33-1.05 um) diffuse emission",
+   "technique": "other",
+   "content": "continuum",
+   "survey": "Gaia DR4",
+   "file": "images/pds-66/pds-66_gaia_dr4.png",
+   "credit": "Gaia DR4 quick-look image, ESA/Gaia/DPAC (archive product, crop)",
+   "hires_url": "https://github.com/SiminTong/gaia_dr4_diffuse_light/blob/main/images/SrcId5844296281847839232.png",
+   "note": "Gaia DR4 source_id 5844296281847839232 (match 0.71\"); field +-1.1\" (2.2\" across) centred on the Gaia source, dashed circles = 0.5\" and 1.0\" radius; colour = uncalibrated flux (EPS); diffuse emission flagged by visual inspection in the Gaia DR4 diffuse-light candidate list",
+   "paper": {
+    "first_author": "Gaia Collaboration",
+    "year": 2016,
+    "title": "The Gaia mission",
+    "journal": "A&A 595, A1",
+    "arxiv": "1609.04153",
+    "bibcode": "2016A&A...595A...1G"
+   },
+   "epoch": "2014-2020"
   }
  ],
  "notes": "ALMA 3mm reveals a ring + 2 gaps invisible at shorter wavelengths; a young gas giant is inferred (not imaged) from Gaia astrometry + disk structure (Ribas et al. 2025, arXiv 2507.11612). MP Mus (PDS 66 field neighbour; = CPD-68 1894, K1Ve): a relatively old (~7-17 Myr) but still gas-rich, near-face-on accreting disk. Added 2026-07-09 to complete the Schneider et al. 2014 STIS GO-12228 gallery (item was the one detected disk absent from the atlas).",
- "last_updated": "2026-07-11",
+ "last_updated": "2026-12-11",
  "plx_mas": 10.2152,
  "mags": {
   "B": 11.38,
